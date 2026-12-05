@@ -1,0 +1,1465 @@
+ticket_id,message,category,source_msg_id
+T0001,"dear support team, is my data stored securely and where waiting for your reply!",General Inquiry,M194
+T0002,"Hi there, sign in with facebook is not letting me into my accunt.",ACCOUNT ACCESS,M026
+T0003,I have a problem. My account got logged out and now it asks for a verification code that I do not have. I have been waiting for a while.,Account Access,M040
+T0004,my bill shows a charge for a service i did not use thanks,Billing Issue,M079
+T0005,"To whom it may concern, my dark mode setting resets every time I restart the app. I need an answer asap.",Technical Issue,M143
+T0006,Need help: the software throws an execption after the latest update. Please advise.,Technical Issue,M132
+T0007,"HELLO TEAM, THE API RETURNS AN ERROR WHEN I SEND A REQUEST",Technical Issue,M142
+T0008,"good morning, the dashboard chrts are not displaying correctly thank you in advance",Technical Issue,M126
+T0009,the dropdown menu does not open thank you in advance,Technical Issue,M153
+T0010,my account says it is disabled for security reasons can someone look into this!,Account Access,M024
+T0011,"Dear support team, do you have a user guide or documentaion? I need an answer asap.",General Inquiry,M185
+T0012,"Hello team, I am locked out of my account and cannot check my payment history.",Account Access,M047
+T0013,"To whom it may concern, I see two identical transactions for the same order. Let me know what to do next.",Billing Issue,M088
+T0014,"Hi, I see a 500 internal server error. I have been waiting for a while.",Technical Issue,M116
+T0015,"Good morning, how often do you release updates? Can someone look into this?",General Inquiry,M218
+T0016,"Hi, my login credentials are rejected on the mobile app but work elsewhere. I need an answer asap.",Account Access,M032
+T0017,I see a 500 internal server error. I have been waiting for a while.,Technical Issue,M116
+T0018,"Hi support, I am unable to sign in with my google account. Let me know what to do next.",Account Access,M011
+T0019,Urgent: two fator authentication keeps rejecting my code. I have been waiting for a while.,Account Access,M008
+T0020,NEED HELP: THE LOGIN PAGE CRASHES WHEN I CLICK SIGN IN,Technical Issue,M156
+T0021,"Hi, I changed my phone number and now I cannot get the sign in code. Please help.",Account Access,M010
+T0022,Need help: where can I find your privcay policy? Waiting for your reply.,General Inquiry,M170
+T0023,"Good morning, where can I find the terms and conditions?",,M200
+T0024,"HELLO, THE WEB PAGE LAYOUT IS BROKEN ON MY PHONE CAN SOMEONE LOOK INTO THIS",Technical Issue,M127
+T0025,"Hello team, I am unable to get past the captcha when trying to log in. Let me know what to do next.",Account Access,M035
+T0026,The mobile app will not install on my android phone. Can someone look into this?,Technical Issue,M134
+T0027,  URGENT:  THE AMOUNT ON MY INVOICE IS DIFFERENT FROM WHAT I AGREED TO PAY PLEASE HELP ,Billing Issue,M061
+T0028,I cancelled my subscription but you still charged my card. Thanks.,Billing Issue,M062
+T0029,The sign in button is not responding on mobile.,Technical Issue,M164
+T0030,I see two identical transactions for the same order.,Billing Issue,M088
+T0031,my card was billed and now my account shows the free plan,Billing Issue,M103
+T0032,"Good morning, I want my money back beause the mobile app kept failing. Thank you in advance.",Billing Issue,M110
+T0033,  The  website layout is broken on my phone. Let me know what to do next. ,Technical Issue,M127
+T0034,my subscription renewal was charged incorrectly thanks,Billing Issue,M059
+T0035,URGENT: CLICKING THE SUBMIT BUTTON DOES NOTHING I HAVE BEEN WAITING FOR A WHILE,Technical Issue,M129
+T0036,i need to update my recovery email because i lost access to the old one i need an answer asap,Account Access,M028
+T0037,i do not remember the email i used to register thanks,Account Access,M025
+T0038,"Hello team, the download gets stuck at 99 percent. I need an answer asap.",Technical Issue,M131
+T0039,"good morning, do you have a user guide or documentation can someone look into this",General Inquiry,M185
+T0040,"Hi, I hope you are well. I am unable to log in on my new phone.",Account Access,M055
+T0041,my data is not shownig up after the update i need an answer asap,Technical Issue,M136
+T0042,"hey, i can't reset my pin to get into my account",Account Access,M030
+T0043,There is a bug in the export to pdf feature. I have been waiting for a while.,Technical Issue,M123
+T0044,The video keeps buffering and stops playing.,Technical Issue,M122
+T0045,"Dear support team, the verification code page keeps loading forever.",Technical Issue,M160
+T0046,i was charged for an account i closed last month let me know what to do next,Billing Issue,M101
+T0047,"Good morning, I found a bug that deletes my draft when I switch tabs. Let me know what to do next.",Technical Issue,M154
+T0048,Can I use your service in other countries? Thanks.,General Inquiry,M175
+T0049,"to whom it may concern, my account got logged out and now it asks for a verification code that i do not have thank you in advance",Account Access,M040
+T0050,"Hi support, the application keeps crashing. Please advise.",Technical Issue,M111
+T0051,I enabled two step verification and now I can not get in. Please advise.,Account Acess,M039
+T0052,I have a problem. Can you send me a receipt for my transaction? Waiting for your reply.,Billing Issue,M071
+T0053,I cancelled my subscription but you still charged my card. Please help.,Billing Issue,M062
+T0054,"Hello, the page shows error 404 when I click on reports. I have been waiting for a while.",Technical Issue,M130
+T0055,Urgent: can you expalin how your pricing works? Let me know what to do next.,General Inquiry,M214
+T0056,My card has been charged but I did not receive a confirmation of payment. I need an answer asap.,Billing Issue,M087
+T0057,Why was I charged a late fee? Let me know what to do next.,Billing Issue,M078
+T0058,My payment went through but my order shows as unpaid. I need an answer asap.,Billing Issue,M072
+T0059,i have not received my invoice for this month,Billing Issue,M060
+T0060,"Hi support, what is the maximum file size I can upload? Can someone look into this?",General Inquiry,M205
+T0061,Urgent: I am unable to change my password because the old password is rejected. Please advise.,Account Access,M021
+T0062,The dropdown menu does not open. I have been waiting for a while.,Technical Issue,M153
+T0063,Two factor authentication keeps rejceting my code.,Account Access,M008
+T0064,My monthly payment keeps getting declined by your system. Thank you in advance.,Billing Issue,M089
+T0065,Need help: I was billed after I deleted my account. Thank you in advance.,Billing Issue,M109
+T0066,"hi support, i am unable to get past the captcha when trying to log in i have been waiting for a while",Account Access,M035
+T0067,My monthly payment keeps getting declined by your sysem.,Billing Issue,M089
+T0068,Urgent: the notification feature stopped working. Thanks.,Technical Issue,M120
+T0069,"Hi there, where can I find your privacy policy?",General Inquiry,M170
+T0070,"HI, I HOPE YOU ARE WELL. MY ACCOUNT HAS BEEN LOCKED AFTER TOO MANY LOGIN ATTEMPTS PLEASE ADVISE",Account Access,M005
+T0071,Need help: I want my money back because the app kept failing. Let me know what to do next.,Billing Issue,M110
+T0072,"Hi there, refund request for a duplicate transaction. Thank you in advance.",Billing Issue,M082
+T0073,I paid for the premium plan but my features are still locked. I have been waiting for a while.,Billing Issue,M107
+T0074,"dear support team, i changed my phone number and now i canot get the login code waiting for your reply!",Account Access,M010
+T0075,my subscription fee increased and i was not informed!,Billing Issue,M084
+T0076,How do I unlock my account? Thank you in advance.,Account Access,M017
+T0077,"to whom it may concern, you charged me after my free trial ended without any warning thank you in advance!",Billing Issue,M074
+T0078,I have a problem. I would like to dispute a charge on my statement. Please advise.,Billing Issue,M077
+T0079,"Hello, please refund the charge from yesterday. Can someone look into this?",Billing Issue,M063
+T0080,"HEY, MY ACCOUNT ACCESS WAS REVOKED WITHOUT ANY NOTICE I NEED AN ANSWER ASAP",Account Access,M044
+T0081,"hi, i hope you are well. can i integrate your product with other tools",General Inquiry,M204
+T0082,"hey, are you open on public holidays thanks",general inquiry,M186
+T0083,"Hi support, the price I was charged is higher than the price on your wesite. I have been waiting for a while.",Billing Issue,M083
+T0084,"hi, i hope you are well. i can not attach files because the uploader keeps failing",Technical Issue,M140
+T0085,Payment was taken but the mobile app still says my trial expired. Please help.,Billing Issue,M106
+T0086,"Dear support team, the notification feature stopped working. Thanks.",Technical Issue,M120
+T0087,the refund was only partial and i need the remaining amount,Billing Issue,M092
+T0088,need help: i would like to recover my account because i no longer have access to my old email waiting for your reply,Account Access,M007
+T0089,"good morning, it says my username or password is incorrect but i am sure they are right please help",Account Access,M009
+T0090,i have a problem. i never received the verificaton code on my phone!,Account Access,M004
+T0091,"Hello, do you charge for extra storage?",General Inquiry,M219
+T0092,need help: i am getting a message that my session expired and i cannot log back in,Account Access,M034
+T0093,How long does it take to process a refund?,General Inquiry,M217
+T0094,"hello, can i use your service in other coutnries thank you in advance",General Inquiry,M175
+T0095,need help: i paid with paypal and the transaction is still pending let me know what to do next,Billing Issue,M080
+T0096,need help: the page shows error 404 when i click on reports,Technical Issue,M130
+T0097,The app shows a loading spinner forever. Thanks.,Technical Issue,M152
+T0098,I cancelled my subscription but you still charged my card. I need an answer asap.,Billing Issue,M062
+T0099,"Hello team, is there a limit on the number of projects I can create? I need an answer asap.",General Inquiry,M207
+T0100,"Dear support team, the bank deducted the money but my subscription is still not active. Thank you in advance.",Billing Issue,M097
+T0101,"Hi support, my subscription fee increased and I was not informed. Can someone look into this?",Billing Issue,M084
+T0102,"Hi, I lost my authenticator app and cannot log in. Let me know what to do next.",Account Access,M018
+T0103,I was charged for an extra user I never added. Can someone look into this?,Billing Issue,M105
+T0104,Urgent: my payment receipt shows the wrong name.,Billing Issue,M095
+T0105,"To whom it may concern, I cancelled my subscription but you still charged my card. Thanks.",Billing Issue,M062
+T0106,I need a copy of my last three inovices.,Billing Issue,M093
+T0107,My account was suspended and I can't sign in. Thanks.,Account Access,M012
+T0108,NEED HELP: THE DISCOUNT CODE WAS NOT APPLIED TO MY TOTAL PLEASE ADVISE,Billing Issue,M069
+T0109,Are you open on public holidays?,General Inquiry,M186
+T0110,Is there a free trial available? Let me know what to do next.,General Inquiry,M178
+T0111,i have a problem. i need to reset my password but i no longer have the registered phone number i have been waiting for a while,Account Access,M038
+T0112,Urgent: can I transfer my subscription to someone else?,General Inquiry,M191
+T0113,"To whom it may concern, I have not received my invoice for this month. Can someone look into this?",Billing Issue,M060
+T0114,"Hey, I would like to dispute a charge on my statement. Thank you in advance.",Billing Issue,M077
+T0115,"good morning, i am unable to sign in with my google account please advise",Account Access,M011
+T0116,Urgent: the verification code is not working. Please advise.,Account Access,M003
+T0117,"dear support team, the paymnet failed but the money was deducted from my account thank you in advance",Billing Issue,M076
+T0118,i am locked out of my account and cannot check my transaction history i have been waiting for a while,Account Access,M047
+T0119,I have a problem. I am unable to open my profile because the verification step fails. Thank you in advance.,Account Access,M054
+T0120,i paid for the premium plan but my features are still locked thank you in advance,Billing Issue,M107
+T0121,"  hi  there, the mobile app crashes as soon as i open it i need an answer asap ",Technical Issue,M118
+T0122,"Hi there, the password reset page shows a server error. Please help.",Technical Issue,M159
+T0123,"hi, i hope you are well. what is the process to become a verified seller i have been waiting for a while",General Inquiry,M196
+T0124,the mobile app shows a blank white screen please advise,Technical Issue,M124
+T0125,"Hi, I hope you are well. The invoice pdf will not download. Please advise.",Technical Issue,M158
+T0126,the report generation never finsihes waiting for your reply,Technical Issue,M150
+T0127,"Hi there, the subscription page is not loading. Please advise.",Technical Issue,M161
+T0128,"Good morning, is there a limit on the number of projcts I can create? I need an answer asap.",General Inquiry,M207
+T0129,i have a problem. there is a bug in the export to pdf feature,Technical Issue,M123
+T0130,"hi there, the integration with my calendar stopped working thanks",Technical Issue,M149
+T0131,i have a problem. an error appears every time i try to open my profile thank you in advance,Technical Issue,M165
+T0132,"hey, i can't authenticate with my fingerprint anyomre and password login also fails please advise!",Account Access,M043
+T0133,how do i update my notification preferences i need an answer asap!,General Inquiry,M198
+T0134,how often do you release updates i need an answer asap,General Inquiry,M218
+T0135,Urgent: I can't attach files because the uploader keeps failing. Please help.,Technical Issue,M140
+T0136,Need help: the mobile app shows a blank white screen. I need an answer asap.,Technical Issue,M124
+T0137,there is an unknown chage on my bank statement from your company waiting for your reply,Billing Issue,M067
+T0138,"dear support team, do you have an office in my city",General Inquiry,M174
+T0139,"Hello, can you expalin how your pricing works? I need an answer asap.",General Inquiry,M214
+T0140,"Hi support, the software throws an exception after the latest update. Please advise.",Technical Issue,M132
+T0141,the invoice page shows a different amount than my card statement can someone look into this,Billing Issue,M104
+T0142,"good morning, i cannot sign in to cancel my subscription i need an answer asap",Account Access,M048
+T0143,I would like to recover my account because I no longer have access to my old email. Please advise.,Account Access,M007
+T0144,Urgent: I am unable to log in on my new phone. I have been waiting for a while.,Account Access,M055
+T0145,"hello, my subscription fee increased and i was not informed can someone look into this!",Billing Issue,M084
+T0146,I cannot get past the captcha when trying to sign in. Thanks.,ACCOUNT ACCESS,M035
+T0147,"  Hi  support, how do I get a certificate after completing a course? Thank you in advance. ",General Inquiry,M202
+T0148,need help: i can not verify my email address to finish signing in!,Account Access,M015
+T0149,The login page keeps sending me back to the sign in screen. Please help.,Account Access,M016
+T0150,I upgraded my account but the payment did not go through. I need an answer asap.,Billing Issue,M102
+T0151,need help: the error message says something went wrong please try again i have been waiting for a while,Technical Issue,M147
+T0152,"Hello team, my subscription fee increased and I was not inforemd. Can someone look into this?",Billing Issue,M084
+T0153,the app will not install on my android phone waiting for your reply,Technical Issue,M134
+T0154,my login credentials are rejected on the mobile app but work elsehwere can someone look into this,Account Access,M032
+T0155,the proration on my plan change looks wrong on the bill thank you in advance,Billing Issue,M098
+T0156,"hello, the installment payment was deducted but not recorded let me know what to do next",Billing Issue,M096
+T0157,My security question answer is not being accepted. Thank you in advance.,Account Access,M019
+T0158,"hi there, i was billed for an account i closed last month thanks",Billing Issue,M101
+T0159,"Hello, my account is blocked so I can't submit the form. Thanks.",Account Access,M051
+T0160,"hi there, what services do you offer thanks",General Inquiry,M166
+T0161,Where can I find your privacy policy?,General Inquiry,M170
+T0162,"to whom it may concern, the sign in button is not responding on mobile let me know what to do next!",Technical Issue,M164
+T0163,I can't log in to see my invoice. Thank you in advance.,Account Access,M046
+T0164,"good morning, the app logs me out and says my password is wrong i have been waiting for a while!",Account Access,M049
+T0165,,Account Access,M027
+T0166,Urgent: my account has been locked after too many login attempts. I have been waiting for a while.,Account Access,M005
+T0167,"hi support, the login page carshes when i click sign in",Technical Issue,M156
+T0168,I want to cancel my subscription and get my money back.,Billing Issue,M085
+T0169,  my  annual subscription was renewed without my permission please advise ,Billing Issue,M075
+T0170,"hi, the system is very slow when i apply filters i need an answer asap",technical issue,M137
+T0171,"GOOD MORNING, I WANT A REFUND FOR MY LAST PAYMENT THANKS",Billing Issue,M058
+T0172,,Technical Issue,M128
+T0173,"hi, i hope you are well. i need to reset my password but i no longer have the registered phone number",Account access,M038
+T0174,"hi, i hope you are well. the payment failed but the money was deducted from my account thanks",Billing Issue,M076
+T0175,i was overcharged on my last bill waiting for your reply,Billing Issue,M070
+T0176,"Hi there, the login page crashes when I click sign in. I need an answer asap.",Technical Issue,M156
+T0177,my account says it is disabled for security reasons can someone look into this!,Account Access,M024
+T0178,my account is blocked so i am unable to submit the form can someone look into this!,Account Access,M051
+T0179,urgent: the checkout page crashes before i can finish please help,Technical Issue,M141
+T0180,"Dear support team, please explain the extra fee on my latest invoice. I need an answer asap.",Billing Issue,M090
+T0181,the proration on my plan change looks wrong on the bill,Billing Issue,M098
+T0182,can you tell me more about your enterprise options i have been waiting for a while,General Inquiry,M182
+T0183,"Hello team, I paid with paypal and the transction is still pending. Thank you in advance.",Billing Issue,M080
+T0184,I have a problem. The app freezes on the billing screen.,Technical Issue,M163
+T0185,"hi, i hope you are well. i enabled two step verification and now i cannot get in thanks",Account Access,M039
+T0186,WHAT SERVCIES DO YOU OFFER THANKS,General Inquiry,M166
+T0187,"Hello team, the magic login link I received does not work. Please advise.",Account Access,M042
+T0188,Do you have an affiliate program? Please help.,General Inquiry,M195
+T0189,"hello team, my monthly payment keeps getting declined by your system waiting for your reply",Billing Issue,M089
+T0190,"Good morning, I was overcharged on my last bill. I need an answer asap.",Billing Issue,M070
+T0191,I changed my phone number and now I cannot get the login code. Waiting for your reply.,Account Access,M010
+T0192,"Hello team, the app is draining my battery and running slowly. Thank you in advance.",Technical Issue,M128
+T0193,urgent: the notification feature stopped working thank you in advance,Technical Issue,M120
+T0194,"dear support team, the payment page shows an error when i enter my card detalis please help",Technical Issue,M157
+T0195,how long does it take to process a refund waiting for your reply,General Inquiry,M217
+T0196,"Hi there, can you send me a receipt for my payment? Can someone look into this?",Billing Issue,M071
+T0197,???,Billing Issue,JUNK1
+T0198,"hello team, can i get a refund because i accidentally bought the premium plan",Billing Issue,M100
+T0199,i have a problem. the sms code for logging in never comes thanks,Account Access,M029
+T0200,the integration with my calndar stopped working!,Technical Issue,M149
+T0201,the upload button does not work can someone look into this,Technical Issue,M117
+T0202,"to whom it may concern, i canceleld my subscription but you still billed my card please advise",Billing Issue,M062
+T0203,"hello team, the app freezes on the billing screen let me know what to do next",Technical Issue,M163
+T0204,"hey, the printing function is not working from the web portal",Technical Issue,M146
+T0205,My account has been locked after too many login attempts. Let me know what to do next.,Account Access,M005
+T0206,i have a problem. it says my username or password is incorrect but i am sure they are right,Account Access,M009
+T0207,is there a mobile app available for your service,General Inquiry,M171
+T0208,Need help: I want my money back because the app kept failing. Waiting for your reply.,Billing Issue,M110
+T0209,my payment was deducted twice,Billing Issue,M057
+T0210,How do I join your comumnity forum? Waiting for your reply.,General Inquiry,M206
+T0211,What is the difference between the basic and premium plans? Thanks.,General Inquiry,M172
+T0212,Urgent: how do I get a certificate after completing a course? I need an answer asap.,General Inquiry,M202
+T0213,"Hello, I see a 500 internal server error. I need an answer asap.",Technical issue,M116
+T0214,"Hello team, clicking the submit button does nothing. Let me know what to do next.",Technical Issue,M129
+T0215,I cancelled my subscription but you still charged my card.,Billing Issue,M062
+T0216,the upload button does not work i have been waiting for a while!,Technical Issue,M117
+T0217,Is there a free trial available? I need an answer asap.,General Inquiry,M178
+T0218,"Good morning, I am not able to log into my dashbaord after changing my password. Waiting for your reply.",Account Access,M045
+T0219,"Hi there, pages are loading very slowly today. I have been waiting for a while.",Technical Issue,M115
+T0220,"  Hi,  I cannot verify my email address to finish signing in. Can someone look into this? ",Account Access,M015
+T0221,"Hi support, the discount code was not applied to my total. Waiting for your reply.",Billing Issue,M069
+T0222,"hi there, my account got logged out and now it asks for a verification code that i do not have can someone look into this",Account Access,M040
+T0223,"Dear support team, I was charged for an extra user I never added.",Billing Issue,M105
+T0224,"Hey, the cupon I used did not reduce my bill.",Billing Issue,M086
+T0225,the site layout is broken on my phone,technical issue,M127
+T0226,"to whom it may concern, i need to recover my account to access my billing details",Account Access,M052
+T0227,I have a problem. The checkout page crashes before I can finish. Please help.,Technical Issue,M141
+T0228,why was i billed a late fee thanks,Billing Issue,M078
+T0229,"Hello team, how do I reset my password? Waiting for your reply.",General Inquiry,M211
+T0230,"Hi support, the coupon I used did not reduce my bill. I need an answer asap.",Billing Issue,M086
+T0231,need help: i receive an error every time i submit a form can someone look into this,Tech Issue,M113
+T0232,The app will not install on my android phone. Thanks.,Technical Issue,M134
+T0233,"Good morning, the app logs me out and says my password is wrong. I need an answer asap.",Account Access,M049
+T0234,  The  checkout billed me and then gave an error. Please advise. ,Billing Issue,M108
+T0235,"Hi there, imgaes are not loading on the web page. Let me know what to do next.",Technical Issue,M133
+T0236,n/a,General Inquiry,JUNK6
+T0237,the app freezes when i open the settings page,Technical Issue,M114
+T0238,I have a problem. How do I cancel my subscription? Thanks.,General Inquiry,M213
+T0239,"Hello, my account is blocked so I can't submit the form. I need an answer asap.",Account Access,M051
+T0240,"hi, i hope you are well. i am getting a message that my session expired and i cannot log back in",Account Access,M034
+T0241,"hi support, the password reset page shows a server error!",Technical Issue,M159
+T0242,"hi, the refund was only partial and i need the remaining amount",Billing Issue,M092
+T0243,"Hey, my dark mode setting restes every time I restart the app.",Technical Issue,M143
+T0244,"Hello team, my monthly payment keeps getting declined by your system. Thanks.",billing,M089
+T0245,SOMEONE TRIED TO LOG IN TO MY ACCOUNT AND NOW IT IS LOCKED,Account Access,M036
+T0246,"hi, i hope you are well. how do i contact your sales team please advise",General Inquiry,M173
+T0247,"Hi support, please explain the extra fee on my latest invoice. Thank you in advance.",Billing Issue,M090
+T0248,i cannot reset my pin to get into my account can someone look into this,Account Access,M030
+T0249,the amount on my invoice is different from what i agreed to pay i need an answer asap,Billing Issue,M061
+T0250,"Dear support team, the site works on chrome but crashes on firefox. I have been waiting for a while.",Technical Issue,M151
+T0251,"hi, i would like to update my payment method on file let me know what to do next",Billing Issue,M065
+T0252,"Hi there, I am getting a message that my session expired and I am unable to log back in. Please advise.",Account Access,M034
+T0253,Need help: it says my username or password is incorrect but I am sure they are right.,Account Access,M009
+T0254,"Hi support, the amount on my invoice is different from what I agreed to pay.",Billing Issue,M061
+T0255,i have a problem. can i get a refund because i accidentally bouhgt the premium plan thanks,Billing Issue,M100
+T0256,"Hey, I cannot open my profile because the verification step fails. Let me know what to do next.",Account Access,M054
+T0257,The website layout is broken on my phone.,Technical Issue,M127
+T0258,"to whom it may concern, how do i become a partner or reseller!",General Inquiry,M187
+T0259,"Dear support team, do you plan to add a dark mode? Please help.",General Inquiry,M208
+T0260,I am not able to log into my dashboard after changing my password. Let me know what to do next.,Account Access,M045
+T0261,The software throws an exception after the latest update. Thank you in advance.,Technical Issue,M132
+T0262,"DEAR SUPPORT TEAM, I NEED TO CHANGE THE BILLING ADDRESS ON MY INVOICE CAN SOMEONE LOOK INTO THIS",Billing Issue,M081
+T0263,"good morning, the invoice pdf will not download i have been waiting for a while",Technical Issue,M158
+T0264,"to whom it may concern, is it possible to use the app offline can someone look into this",General Inquiry,M216
+T0265,urgent: the bank deducted the money but my subscription is still not active i need an answer asap!,Billing Issue,M097
+T0266,"Hey, I am getting a message that my session expired and I cannot log back in.",Account Access,M034
+T0267,"HELLO, THE AMOUNT ON MY INVOICE IS DIFFERENT FROM WHAT I ARGEED TO PAY I HAVE BEEN WAITING FOR A WHILE",Billing Issue,M061
+T0268,"  hello  team, the sms code for logging in never comes thank you in advance ",Account Access,M029
+T0269,,General Inquiry,M180
+T0270,My accuont was suspended and I cannot sign in.,Account Access,M012
+T0271,I have a problem. I would like to know more about your priicng tiers. Can someone look into this?,General Inquiry,M209
+T0272,I have a problem. The website crashes when I open my account stetings. Thanks.,Technical Issue,M162
+T0273,urgent: the login page keeps sending me back to the sign in screen waiting for your reply!,Account Access,M016
+T0274,when will the new feature be released please advise!,General Inquiry,M184
+T0275,"hello team, i paid for the premium plan but my features are still locked please advise",Billing Issue,M107
+T0276,"Hello, the chat feature is lagging and messages are delyed.",Technical Issue,M135
+T0277,do you offer a student discount,General Inquiry,M169
+T0278,  Can  you tell me more about your enterprise options? ,General Inquiry,M182
+T0279,THE MOBILE APP SHOWS A LOADING SPINNER FOREVER I NEED AN ANSWER ASAP,Technical Issue,M152
+T0280,The password reset page shows a server error. I need an answer asap.,Technical Issue,M159
+T0281,my account is blocked so i cannot submit the form let me know what to do next,Account Access,M051
+T0282,What payment methods do you accept? Can someone look into this?,General Inquiry,M176
+T0283,The sign in page crashes when I click sign in.,Technical Issue,M156
+T0284,"Hi, is there a free trial available?",General Inquiry,M178
+T0285,"HEY, MY ACCOUNT ACCESS WAS REVOKED WITHOUT ANY NOTICE I NEED AN ANSWER ASAP",Account Access,M044
+T0286,the payment page shows an error when i enter my card details thank you in advance,Technical Issue,M157
+T0287,i was billed for an account i closed last month thank you in advance,Billing Issue,M101
+T0288,"Hi, I hope you are well. My card has been charged but I did not receive a confirmation of payment. Thank you in advance.",Billing Issue,M087
+T0289,urgent: what happens to my data if i cancel my plan,General Inquiry,M201
+T0290,The discount code was not applied to my total. Please help.,Billing Issue,M069
+T0291,The discount code was not applied to my total. I need an answer asap.,Billing Issue,M069
+T0292,Do you have an affiliate program?,General Inquiry,M195
+T0293,urgent: how many users can i add to the standard plan,General Inquiry,M193
+T0294,Need help: what happens to my data if I cancel my plan? Please advise.,General Inquiry,M201
+T0295,"Hi, I hope you are well. The invoice page shows a different amount than my card statement. Waiting for your reply.",Billing Issue,M104
+T0296,URGENT: MY USERNAME IS NOT RECOGNIZED BY THE SYSTEM I HAVE BEEN WAITING FOR A WHILE,Account Access,M037
+T0297,"to whom it may concern, the dropdown menu does not open",Technical Issue,M153
+T0298,how do i cnotact your sales team,General Inquiry,M173
+T0299,"hello team, the website works on chrome but crashes on firefox i need an answer asap",Technical Issue,M151
+T0300,"Hey, how do I contact your sales team? I have been waiting for a while.",General Inquiry,M173
+T0301,my account access was revoked without any notice i need an answer asap,Account Access,M044
+T0302,The reset password link has expired. Can someone look into this?,Account Access,M013
+T0303,"hello, how can i check my billing history waiting for your reply",General Inquiry,M212
+T0304,"Hello team, I need to reset my password but I no longer have the registered phone number. I have been waiting for a while.",Account Access,M038
+T0305,test,Account Access,JUNK3
+T0306,"hi there, my account got logged out and now it asks for a verification code that i do not have can someone look into this",Account Access,M040
+T0307,my payment was deducted twice waiting for your reply,Billing Issue,M057
+T0308,"to whom it may concern, the invoice pdf will not download",Technical Issue,M158
+T0309,"To whom it may concern, you charged me after my free trial ended without any warning. Thanks.",Billing Issue,M074
+T0310,i upgraded my account but the payment did not go through waiting for your reply!,Billing Issue,M102
+T0311,My login credentials are rejected on the mobile app but work elsewhere.,Account Access,M032
+T0312,"  hi,  how do i unlock my account ",Account Access,M017
+T0313,,Billing Issue,M079
+T0314,"Hi, I hope you are well. I need to change the billing address on my invoice. Please help.",Billing Issue,M081
+T0315,I DO NOT REMEMBER THE EMAIL I USED TO REGISTER CAN SOMEONE LOOK INTO THIS,Account Access,M025
+T0316,"hi, i hope you are well. my payment receipt shows the wrong name please advise",Billing Issue,M095
+T0317,need help: i would like to recover my account because i no longer have access to my old email waiting for your reply,Account Access,M007
+T0318,"Good morning, an error appears every time I try to open my profile. Thanks.",Technical Issue,M165
+T0319,"HELLO, THE APPLICATION CLOSES BY ITSELF AFTER A FEW SECONDS THANK YOU IN ADVANCE",Technical Issue,M139
+T0320,"hey, the chat feature is lagging and messages are delayed can someone look into this",technical issue,M135
+T0321,need help: how can i recover my account if i forgot my username let me know what to do next,Account Access,M041
+T0322,"Good morning, I want my money back beause the mobile app kept failing. Thank you in advance.",Billing Issue,M110
+T0323,,Account Access,M055
+T0324,What are your operating hours? I have been waiting for a while.,General Inquiry,M168
+T0325,"Hi there, my account has been locked after too many login attempts. I have been waiting for a while.",Account Access,M005
+T0326,"Good morning, images are not loading on the website. Please advise.",Technical Issue,M133
+T0327,Please help me recover my login details. Waiting for your reply.,Account Access,M031
+T0328,"hi there, images are not loading on the website let me know what to do next",Technical Issue,M133
+T0329,i have a problem. the video keeps buffering and stops playing i have been waiting for a while,Technical Issue,M122
+T0330,"Good morning, the application keeps crashing.",Technical Issue,M111
+T0331,"good morning, the invoice pdf will not download i have been waiting for a while",Technical Issue,M158
+T0332,  I  have a problem. Where can I find the terms and conditions? Please help. ,GENERAL INQUIRY,M200
+T0333,"Hi, I hope you are well. The website works on chrome but crashes on firefox.",Technical Issue,M151
+T0334,"Dear support team, I keep getting an invalid credentials message. Let me know what to do next.",Account Access,M027
+T0335,i cannot log in to download my receipt please advise,Account Access,M050
+T0336,"Hi, I hope you are well. I would like to update my payment method on file. Let me know what to do next.",Billing Issue,M065
+T0337,The amount on my invoice is different from what I argeed to pay. I have been waiting for a while.,Billing Issue,M061
+T0338,need help: i need to recover my account to access my billing details thanks!,Account Access,M052
+T0339,"Hi support, my account was suspended and I cannot sign in. Can someone look into this?",Account Access,M012
+T0340,how do i get a certificate after completing a course i need an answer asap,General Inquiry,M202
+T0341,urgent: i want to recover my account because i no longer have access to my old email please help,Account Access,M007
+T0342,"Dear support team, I want to regain access to my deactivated account. Thank you in advance.",Account Access,M023
+T0343,Need help: after the update I cannot sign in and it says invlaid credentials. I have been waiting for a while.,ACCOUNT ACCESS,M053
+T0344,Need help: the verification code page keeps loading froever. Thank you in advance.,Technical Issue,M160
+T0345,AFTER THE UPDATE I CANOT SIGN IN AND IT SAYS INVALID CREDENTIALS,Account Access,M053
+T0346,"hi, i hope you are well. the audio is out of sync in the video calls",Technical Issue,M148
+T0347,the applicaion keeps crashing i have been waiting for a while,Technical Issue,M111
+T0348,i have a problem. do you have an office in my city,General Inquiry,M174
+T0349,I can't log in to see my invoice. Thank you in advance.,Account Access,M046
+T0350,How do I add another team member to my plan? Thanks.,General Inquiry,M181
+T0351,"To whom it may concern, sign in with facebook is not lettng me into my account. I have been waiting for a while.",Account Access,M026
+T0352,"Hello team, I need to recover my account to access my billing details. Thank you in advance.",Account Access,M052
+T0353,"hi, i hope you are well. is there a free trial available",General Inquiry,M178
+T0354,Need help: the audio is out of sync in the video calls.,Technical Issue,M148
+T0355,the integration with my calendar stopped working please advise,Technical Issue,M149
+T0356,"Hi support, the website is not loading properly. Waiting for your reply.",Technical Issue,M112
+T0357,"hi, an error appears every time i try to open my profle let me know what to do next",Technical Issue,M165
+T0358,"to whom it may concern, what are your operating hours",General Inquiry,M168
+T0359,urgent: i cannot log in to download my receipt please help,Account Access,M050
+T0360,"To whom it may concern, does the premium plan include priority support? Waiting for your reply.",General Inquiry,M203
+T0361,how can i upgrade my plan can someone look into this,General Inquiry,M167
+T0362,can i use your servcie in other countries waiting for your reply!,General Inquiry,M175
+T0363,"Hi, I receive an error every time I submit a form.",Technical Issue,M113
+T0364,The error message says something went wrong please try again. Please help.,Tech Issue,M147
+T0365,"good morning, i cannot get past the captcha when trying to log in",Account Access,M035
+T0366,The audio is out of sync in the video calls. Please help.,Technical Issue,M148
+T0367,"Good morning, the bank deducted the money but my subscription is still not active. Waiting for your reply.",Billing Issue,M097
+T0368,the system went down and i cannot use any features please help,Technical Issue,M155
+T0369,The system is very slow when I apply filters. Thank you in advance.,Technical Issue,M137
+T0370,"Hi support, the page shows error 404 when I click on reports. Thanks.",Technical Issue,M130
+T0371,"Hello, how can I check my billing history?",General Inquiry,M212
+T0372,the payment failed but the money was deducted from my account!,Billing Issue,M076
+T0373,need help: can you send me a receipt for my payment let me know what to do next!,Billing Issue,M071
+T0374,"To whom it may concern, the search bar returns no results even though the data exists.",Technical Issue,M121
+T0375,urgent: after the update i cannot sign in and it says invalid credentials waiting for your reply,Account Access,M053
+T0376,"Hey, two factor authentication keeps rejecting my code. Thanks.",Account Access,M008
+T0377,Urgent: I would like to dispute a charge on my statement. Please advise.,Billing Issue,M077
+T0378,"good morning, refund reuqest for a duplicate transaction please advise",Billing Issue,M082
+T0379,"HI THERE, I AM NOT ABLE TO LOG INTO MY DASHBOARD AFTER CHANGING MY PASSWORD PLEASE HELP",Account Access,M045
+T0380,"HI, I HOPE YOU ARE WELL. WHAT SHOULD I DO IF I WOULD LIKE TO CHANGE MY USERNAME PLEASE HELP",General Inquiry,M220
+T0381,"Hello, the login page keeps sending me back to the sign in screen. Thank you in advance.",Account Access,M016
+T0382,Urgent: I have not received my invoice for this month. Please help.,Billing Issue,M060
+T0383,"Hi support, I cannot verify my email address to finish signing in. Let me know what to do next.",Account Access,M015
+T0384,Do you plan to add a dark mode? I have been waiting for a while.,General Inquiry,M208
+T0385,"Hi, the login page crashes when I click sign in. Please help.",Technical Issue,M156
+T0386,i have a problem. i enabled two step verification and now i cannot get in,Account Access,M039
+T0387,"Hello team, I need a copy of my last three invoices. Let me know what to do next.",Billing Issue ,M093
+T0388,"hello, i cannot authenticate with my fingerprint anymore and password login also fails",Account Access,M043
+T0389,what payment methods do you accept please help,General Inquiry,M176
+T0390,"Hi, I hope you are well. The page shows error 404 when I click on rpeorts.",Technical Issue,M130
+T0391,"Hey, the installment payment was deducted but not recorded. I have been waiting for a while.",Billing Issue,M096
+T0392,"Hi, I hope you are well. I cannot open my profile because the verification step fails. Please help.",Account Access,M054
+T0393,"Hello team, how can I recover my account if I forgot my username? Please help.",Account Access,M041
+T0394,"Hello, where can I download my invoices? I have been waiting for a while.",General Inquiry,M215
+T0395,"Hello, what srvices do you offer? Thanks.",General Inquiry,M166
+T0396,"dear support team, my security question answer is not being accepted let me know what to do next",Account Access,M019
+T0397,"hey, where can i download my invoices can someone look into this",General Inquiry,M215
+T0398,the magic login link i received does not work thank you in advance,Account Access,M042
+T0399,the payment failed but the money was deducted from my account please help,Billing Issue,M076
+T0400,URGENT: THE DROPDOWN MENU DOES NOT OPEN I NEED AN ANSWER ASAP,Technical Issue,M153
+T0401,The subscription page is not loading.,Technical Issue,M161
+T0402,"HI SUPPORT, MY ACCOUNT IS BLOCKED SO I CANNOT SUBMIT THE FORM THANK YOU IN ADVANCE",Account Access,M051
+T0403,Need help: I do not remember the email I used to regsiter. Please advise.,Account Access,M025
+T0404,pages are loading very slowly today let me know what to do next,Technical Issue,M115
+T0405,"hey, the upload button does not work can someone look into this",Technical Issue,M117
+T0406,I WAS BILLED AFTER I DELETED MY ACCOUNT,Billing Issue,M109
+T0407,"Hey, I cannot reset my pin to get into my account. Please help.",Account Access,M030
+T0408,"To whom it may concern, what is your return policy? Let me know what to do next.",General Inquiry,M183
+T0409,"hi, i hope you are well. i am unable to change my password because the old password is rejected please help",Account Access,M021
+T0410,"hi, i hope you are well. the mobile app shows a loading spinner forever thank you in advance!",Tech Issue,M152
+T0411,MY DATA IS NOT SHOWING UP AFTER THE UPDATE WAITING FOR YOUR REPLY,Technical Issue,M136
+T0412,"Hi, my card was charged and now my account shows the free plan.",Billing Issue,M103
+T0413,"Hi there, how can I upgrade my plan?",General Inquiry,M167
+T0414,"Hi, I hope you are well. The software throws an exception after the latest update. Can someone look into this?",Technical Issue,M132
+T0415,The page keeps refreshing and I lose everything I typed.,Technical Issue,M145
+T0416,"Hi there, the app is draining my battery and running slowly.",Technical Issue,M128
+T0417,"to whom it may concern, the sms code for logging in never comes thanks",Account Access,M029
+T0418,The chat feature is lagging and messages are delayed. I have been waiting for a while.,Technical Issue,M135
+T0419,"hello, the chat feature is lagging and messages are delayed i need an answer asap!",Technical Issue,M135
+T0420,The bank deducted the money but my subscription is still not active. Can someone look into this?,Billing Issue,M097
+T0421,"Dear support team, the discount code was not applied to my total. Please advise.",Billing Issue,M069
+T0422,I have a problem. There is an unknown charge on my bank statement from your company. Let me know what to do next.,Billing Issue,M067
+T0423,"Hi, I cannot access my account even after resetting my password. Waiting for your reply.", Account Access ,M002
+T0424,The otp code expires before I can type it. I have been waiting for a while.,Account Access,M022
+T0425,"Hi there, the audio is out of sync in the video calls. Waiting for your reply.",Technical issue,M148
+T0426,How can I recover my account if I forgot my username? Thank you in advance.,Account Access,M041
+T0427,i cannot authenticate with my fingerprint anymore and password login also fails can someone look into this,Account Access,M043
+T0428,"Hi support, I need to cancel my subscription and get my money back. Thanks.",Billing Issue,M085
+T0429,"to whom it may concern, the magic login link i received does not work",Account Access,M042
+T0430,urgent: the upload button does not work,Technical Issue,M117
+T0431,The verification code page keeps loading forever. Please help.,Technical Issue,M160
+T0432,Need help: what is the maximum file size I can upload? I need an answer asap.,General Inquiry,M205
+T0433,"Hi, I would like to dispute a charge on my statement. Can someone look into this?",Billing Issue,M077
+T0434,The installment payment was deducted but not recorded. Waiting for your reply.,Billing Issue,M096
+T0435,My security question answer is not being accepted. Please help.,Account Access,M019
+T0436,i have a problem. what is the process to become a verified seller i have been waiting for a while,General Inquiry,M196
+T0437,"Hi, I hope you are well. I can not sign in to cacel my subscription. Please advise.",Account Access,M048
+T0438,"hello, i am locked out of my account and cannot check my transaction history please help",Account Access,M047
+T0439,"hello, i was billed for an upgrade i did not request thank you in advance",Billing Issue,M094
+T0440,How long does shiping usually take? Thank you in advance.,General Inquiry,M177
+T0441,I have a problem. Can I schedule a demo of your product? I need an answer asap.,General Inquiry,M197
+T0442,"To whom it may concern, I am locked out of my profile. Can someone look into this?",Account Access,M020
+T0443,Need help: I want to cancel my subscription and get my money back. Thanks.,Billing Issue,M085
+T0444,"To whom it may concern, what are your operating hours? Can someone look into this?",General Inquiry,M168
+T0445,The checkout page crashes before I can finish. I have been waiting for a while.,Technical Issue,M141
+T0446,please refund the charge from yesterday let me know what to do next,Billing Issue,M063
+T0447,"dear support team, i was billed in the wrong currency i have been waiting for a while",Billing Issue,M091
+T0448,please explain the extra fee on my latest invoice,Billing Issue,M090
+T0449,"hi, i hope you are well. the coupon i used did not reduce my bill please help",Billing Issue,M086
+T0450,i have a problem. i was billed in the wrong currency can someone look into this!,Billing Issue,M091
+T0451,i have a problem. i want to regain access to my deactivated acconut thank you in advance,Account Access,M023
+T0452,do you offer customer support on weekends,General Inquiry,M199
+T0453,"hello team, how do i become a partner or reseller!",General Inquiry,M187
+T0454,My bill shows a carge for a service I did not use. Please help.,Billing Issue,M079
+T0455,The system went down and I am unable to use any features. Please help.,Technical Issue,M155
+T0456,"Hello, the app will not install on my android phone. I need an answer asap.",Technical Issue,M134
+T0457,i have a problem. which browsers do you support thank you in advance,General Inquiry,M188
+T0458,"To whom it may concern, I want to cancel my sbscription and get my money back. I have been waiting for a while.",Billing Issue,M085
+T0459,Urgent: I was charged for an account I closed last month. Waiting for your reply.,Billing Issue,M101
+T0460,Refund request for a duplicate transaction. Let me know what to do next.,Billing Issue,M082
+T0461,"Dear support team, there is a glitch where the buttons overlap on the screen. Let me know what to do next.",Technical Issue,M138
+T0462,I have a problem. What features are included in the pro plan?,general inquiry,M179
+T0463,How long does shipping usually take? Please advise.,General Inquiry,M177
+T0464,"dear support team, i see two iedntical transactions for the same order!",Billing Issue,M088
+T0465,"HI, I HOPE YOU ARE WELL. PLEASE REFUND THE CHARGE FROM YESTERDAY PLEASE ADVISE",Billing Issue,M063
+T0466,my refund has not arrived yet after two weeks,Billing Issue,M068
+T0467,Urgent: I think someone else hacked my account and chaned my password. Let me know what to do next.,Account Access,M014
+T0468,"to whom it may concern, i need to change the billing address on my invoice please help",Billing Issue,M081
+T0469,What is the difference between the basic and premium plans?,General Inquiry,M172
+T0470,asdf,General Inquiry,JUNK2
+T0471,The app is not compatible with my new operating system version. Let me know what to do next.,Technical issue,M144
+T0472,"Good morning, my subscription renewal was charged incorrectly. Please help.",Billing Issue,M059
+T0473,"Hi support, can I transfer my subscription to someone else?",General Inquiry,M191
+T0474,  My  subscription fee increased and I was not informed. Thank you in advance. ,Billing Issue,M084
+T0475,"to whom it may concern, i want to regain access to my deactivated account thanks",Account Access,M023
+T0476,I cannot attach files because the uploader keeps failing.,Technical Issue,M140
+T0477,need help: my monthly payment keeps getting declined by your system let me know what to do next!,Billing Issue,M089
+T0478,My credit card was declined even though it has enough balance.,Billing Issue,M064
+T0479,How long does shipping usually take? Thanks.,General Inquiry,M177
+T0480,"hello team, what is your return policy can someone look into this",General Inquiry,M183
+T0481,"hi support, the application closes by itself after a few seconds",Technical Issue,M139
+T0482,"Hi support, I was charged twice for my monthly subscription. I have been waiting for a while.",Billing Issue,M056
+T0483,do you offer a student discount thanks,General Inquiry,M169
+T0484,"hi support, the video keeps buffering and stops playing i need an answer asap",Technical Issue,M122
+T0485,"Hello, are you open on public holidyas? Thank you in advance.",General Inquiry,M186
+T0486,"good morning, payment was taken but the mobile app still says my trial expired i have been waiting for a while!",Billing Issue,M106
+T0487,I see two identical transactions for the same order. Let me know what to do next.,Billing Issue,M088
+T0488,"good morning, i recieve an error every time i submit a form i need an answer asap",Technical Issue,M113
+T0489,The mobile app freezes on the billing screen. Waiting for your reply.,TECHNICAL ISSUE,M163
+T0490,"good morning, i need a tax invoice for my company please help",Billing Issue,M073
+T0491,"Hey, I am not able to log into my dashborad after changing my password. Thank you in advance.",Account Access,M045
+T0492,"Hi there, I was billed for a plan I never subscribed to. I need an answer asap.",Billing Issue,M066
+T0493,Urgent: how do I contact your sales team?,General Inquiry,M173
+T0494,my bill shows a charge for a service i did not use i need an answer asap,Billing Issue,M079
+T0495,"good morning, my card has been charged but i did not receive a confirmation of payment",Billing Issue,M087
+T0496,"Good morning, what paymnt methods do you accept? Please advise.",General Inquiry,M176
+T0497,how do i cancel my subscription please advise!,General Inquiry,M213
+T0498,the page keeps refreshing and i lose everything i typed thank you in advance!,Technical Issue,M145
+T0499,Need help: the report generation never finshes. Please help.,Technical Issue,M150
+T0500,"hey, i get a timeout error when i try to save my work please help!",Technical Issue,M125
+T0501,"hello team, my account is blocked so i cannot submit the form please help!",Account Access,M051
+T0502,i upgraded my account but the payment did not go through can someone look into this!,Billing Issue,M102
+T0503,"to whom it may concern, i lost my authenticator app and cannot sign in can someone look into this",Account Access,M018
+T0504,"Hi, I hope you are well. Sign in with facebook is not letting me into my account. Let me know what to do next.",Account Access,M026
+T0505,"Hi, I hope you are well. The magic sign in link I received does not work. Can someone look into this?",Account Access,M042
+T0506,I have a problem. How long does it take to process a refund?,General Inquiry,M217
+T0507,"Hi there, how long does shipping usually take?",General Inquiry,M177
+T0508,"Hi there, I cannot authenticate with my fingerprint anymore and password login also fails. Let me know what to do next.",Account Access,M043
+T0509,"Hello team, I am locked out of my account and cannot check my payment hisory. Can someone look into this?",Account Access,M047
+T0510,"To whom it may concern, do you have an office in my city? Let me know what to do next.",General Inquiry,M174
+T0511,"Hey, the system went down and I cannot use any features. I have been waiting for a while.",Technical Issue,M155
+T0512,"hi there, the reset password link has expired i need an answer asap",Account Access,M013
+T0513,The application will not install on my android phone.,Technical Issue,M134
+T0514,"Good morning, the web page layout is broken on my phone. Can someone look into this?",Technical Issue,M127
+T0515,i need to cancel my subscription and get my money back please help,Billing Issue,M085
+T0516,"Hi, I was charged in the wrong currency. Can someone look into this?",Billing Issue,M091
+T0517,urgent: how do i join your community forum please advise,General Inquiry,M206
+T0518,"Hi, I hope you are well. Do you offer discounts for annual plans? Waiting for your reply.",General Inquiry,M189
+T0519,"hi there, the report generation never finishes",Technical Issue,M150
+T0520,THE MAGIC SIGN IN LINK I RECEIVED DOES NOT WORK I HAVE BEEN WAITING FOR A WHILE, Account Access ,M042
+T0521,"Hello team, how can I check my biling history? Can someone look into this?",,M212
+T0522,"Good morning, refund request for a duplicate transaction. Can someone look into this?",Billing Issue,M082
+T0523,"hi, i hope you are well. i can not log in to download my receipt can someone look into this!",Account Access,M050
+T0524,The app crshes as soon as I open it. I need an answer asap.,Technical Issue,M118
+T0525,How does your referral program work? I have been waiting for a while.,General Inquiry,M210
+T0526,"  hey,  my payment receipt shows the wrong name i have been waiting for a while ",Billing Issue,M095
+T0527,"Hi, I hope you are well. The price I was charged is higher than the price on your webite.",Billing,M083
+T0528,i was billed for a plan i never subscribed to can someone look into this,Billing Issue,M066
+T0529,"Hi, the app is not compatible with my new operating system version. Please advise.",Technical Issue,M144
+T0530,  I  have a problem. I can not sign in to cancel my subscription. Can someone look into this? ,Account Access,M048
+T0531,"To whom it may concern, the mobile app freezes when I open the settings page. Can someone look into this?",Technical Issue,M114
+T0532,"to whom it may concern, how many users can i add to the standard plan let me know what to do next",General Inquiry,M193
+T0533,"HI SUPPORT, THE PRORATION ON MY PLAN CHANGE LOOKS WRONG ON THE BILL PLEASE ADVISE",Billing Issue,M098
+T0534,How do I join your community forum? Thank you in advance.,General Inquiry,M206
+T0535,"To whom it may concern, I am lcoked out of my account and cannot check my transaction history. Can someone look into this?",Account Access,M047
+T0536,I cannot log in to see my invoice.,Account Access,M046
+T0537,"hi, i hope you are well. the subscription page is not loading",Technical Issue,M161
+T0538,Urgent: the download gets stuck at 99 percent. Please advise.,Technical Issue,M131
+T0539,I cannot access my account even after resetting my password. Waiting for your reply.,Account Access,M002
+T0540,I do not remember the email I used to register. Let me know what to do next.,Account Access,M025
+T0541,"Hello team, I need to reset my password but I no longer have the registered phone number. Please advise.",Account Access,M038
+T0542,"hey, the website is not loading properly",Technical,M112
+T0543,"HI SUPPORT, THE APP CRASHES AS SOON AS I OPEN IT I NEED AN ANSWER ASAP",Technical Issue,M118
+T0544,"  Good  morning, the report generation never finishes. ",Technical Issue,M150
+T0545,I am locked out of my profile.,Account Access,M020
+T0546,Urgent: the website crashes when I open my account settings. Thanks.,Technical Issue,M162
+T0547,i would like to know more about your pricing tiers waiting for your reply,General Inquiry,M209
+T0548,I paid for the premium plan but my features are still locked. I have been waiting for a while.,Billing Issue,M107
+T0549,"HELLO TEAM, I AM LOCKED OUT OF MY PROFILE",Account Access,M020
+T0550,"HELLO TEAM, HOW DO I CHANGE MY PROFILE PCITURE CAN SOMEONE LOOK INTO THIS",General Inquiry,M190
+T0551,need help: i found a bug that deltes my draft when i switch tabs,Technical Issue,M154
+T0552,need help: account verification failed and i cannot continue to log in let me know what to do next!,Account Access,M033
+T0553,the system is very slow when i apply filters please help,Technical Issue,M137
+T0554,"  To  whom it may concern, my subscription renewal was billed incorrectly. Can someone look into this? ",Billing Issue,M059
+T0555,"hi, i hope you are well. i am locked out of my account and cannot check my payment history let me know what to do next!",Account Access,M047
+T0556,i can't authenticate with my fingerprint anymore and password login also fails please advise,Account Access,M043
+T0557,The search bar returns no results even though the data exists. Let me know what to do next.,Technical Issue,M121
+T0558,"to whom it may concern, i upgraded my account but the payment did not go through please advise",Billing Issue,M102
+T0559,"hello team, how do i change my profile picture",General Inquiry,M190
+T0560,How do I join your community forum? Waiting for your reply.,General Inquiry,M206
+T0561,"Hi there, the page shows error 404 when I click on reports. Waiting for your reply.",Technical Issue,M130
+T0562,"hi support, do you charge for extra storage please advise!",General Inquiry,M219
+T0563,"hello team, my payment went through but my order shows as unpaid thanks",Billing Issue,M072
+T0564,"good morning, the invoice page shows a different amount than my card statement i have been waiting for a while",Billing Issue,M104
+T0565,"Hello, I forogt my password and cannot log in.",Account Access,M001
+T0566,"Good morning, my card was charged and now my account shows the free plan. I have been waiting for a while.",Billing Issue,M103
+T0567,i have a problem. there is an unknown charge on my bank statement from your company i have been waiting for a while,Billing Issue,M067
+T0568,I cannot log in to see my invoice. Please advise.,Account Access,M046
+T0569,"hi, i hope you are well. i forgot my password and am unable to sign in thank you in advance",Account Access,M001
+T0570,Images are not loading on the website. Can someone look into this?,Technical Issue,M133
+T0571,The api reurns an error when I send a request. Thanks.,Technical Issue,M142
+T0572,the audio is out of sync in the video calls,Technical Issue,M148
+T0573,the password reset email never arrives in my inbox please advise,Account Access,M006
+T0574,Why was I charged a late fee? Please help.,Billing Issue,M078
+T0575,urgent: i cannot get past the captcha when trying to log in please advise,Account Access,M035
+T0576,i am locked out of my profile thanks!,Account Access,M020
+T0577,"hi support, the price i was chraged is higher than the price on your website thank you in advance",Billing Issue,M083
+T0578,need help: the invoice pdf will not download,Technical Issue,M158
+T0579,"hello, how often do you release updates",General Inquiry,M218
+T0580,"good morning, what is the difference between the basic and premium plans let me know what to do next",General Inquiry,M172
+T0581,What happens to my data if I cancel my plan? Please advise.,General Inquiry,M201
+T0582,The app is not compatible with my new operating system version. Waiting for your reply.,Technical Issue,M144
+T0583,,Billing Issue,M108
+T0584,"Hello team, how do I join your community forum? Thank you in advance.",General Inquiry,M206
+T0585,"Hello team, I cannot open my profile because the verification step fails. Let me know what to do next.",Account Access,M054
+T0586,"hi there, i am not able to log into my dashboard after changing my password!",Account Access,M045
+T0587,"Hi, my credit card was declined even though it has enough balance. Let me know what to do next.",Billing Issue,M064
+T0588,"Dear support team, I cannot log in to see my invoice. I need an answer asap.",Account Access,M046
+T0589,i was billed for an account i closed last month thank you in advance,Billing Issue,M101
+T0590,"Hi support, what payment methods do you accept? Please help.",General Inquiry,M176
+T0591,i have a problem. the amount on my invoice is different from what i agreed to pay thanks,Billing Issue,M061
+T0592,i paid with paypal and the transaction is still pending!,Billing Issue,M080
+T0593,need help: the verification code page keeps loading forever please help,Technical Issue,M160
+T0594,payment was taken but the app still says my trial expired let me know what to do next,Billing Issue,M106
+T0595,Urgent: what is the difference between the basic and premium plans? I have been waiting for a while.,general inquiry,M172
+T0596,The coupon I used did not reduce my bill. Thank you in advance.,Billing Issue,M086
+T0597,need help: account verification failed and i am unable to continue to sign in,Account Access,M033
+T0598,"Hi, what languages does your platform support?",General Inquiry,M192
+T0599,"To whom it may concern, the payment page shows an error when I enter my card details. Please advise.",Technical Issue,M157
+T0600,"Hi, the login page crashes when I click sign in. Please help.",Technical Issue,M156
+T0601,,Technical Issue,M124
+T0602,I changed my phone number and now I cannot get the login code. Can someone look into this?,Account Access,M010
+T0603,Need help: the mobile app is not compatible with my new operating system version. Let me know what to do next.,Technical Issue,M144
+T0604,  THE  PRICE I WAS CHARGED IS HIGHER THAN THE PRICE ON YOUR WEBITE ,billing issue,M083
+T0605,"hi, i hope you are well. the chat feature is lagging and messages are deayed thank you in advance",Technical Issue,M135
+T0606,Please help me recover my login details. Please advise.,Account Access,M031
+T0607,The checkout page crashes before I can fiish.,Technical Issue,M141
+T0608,hello,Technical Issue,JUNK4
+T0609,"To whom it may concern, I would like to dispute a charge on my statement.",Billing Issue,M077
+T0610,"Hello team, the sign in button is not responding on mobile. Can someone look into this?",Technical issue,M164
+T0611,Need help: the installment payment was deducted but not recorded.,Billing Issue,M096
+T0612,"hi there, the reset password link has expired",Account Access,M013
+T0613,"Hey, how do I update my notification preferences?",General Inquiry,M198
+T0614,urgent: i am unable to attach files because the uploader keeps failing,Technical Issue,M140
+T0615,"hi, i hope you are well. i get a timeout error when i try to save my work",Technical Issue,M125
+T0616,i have a problem. is my data stored securely and where please help,General Inquiry,M194
+T0617,"  Hello,  how do I update my notification preferences? I need an answer asap. ",General Inquiry,M198
+T0618,"Hi, I hope you are well. My dark mode steting resets every time I restart the app. Thanks.",Technical Issue,M143
+T0619,"good morning, do you plan to add a dark mode",General Inquiry,M208
+T0620,Is my data stored securely and where? Thank you in advance.,General Inquiry,M194
+T0621,my account got logged out and now it asks for a verification code that i do not have thank you in advance,Account Access,M040
+T0622,"hi, i hope you are well. my debit card was charged after i removed it from my accunt",Billing Issue,M099
+T0623,"to whom it may concern, i need to recover my account to access my billing deatils can someone look into this",Account Access,M052
+T0624,My monthly payment keeps getting declined by your system.,Billing Issue,M089
+T0625,Need help: I forgot my password and cannot log in. Please advise.,Account Access,M001
+T0626,i forgot my password and cannot log in please help!,Account Access,M001
+T0627,Need help: I am not able to log into my dashboard after changing my password.,Account Access,M045
+T0628,I was billed in the wrong curency. I need an answer asap.,Billing Issue,M091
+T0629,"hi support, is it possible to use the app offline!",General Inquiry,M216
+T0630,Need help: I was billed after I deleted my account. Thank you in advance.,Billing Issue,M109
+T0631,"HELLO, PLEASE HELP ME RECOVER MY LOGIN DETAILS",Account Access,M031
+T0632,I was billed for an upgrade I did not request. Thanks.,Billing Issue,M094
+T0633,"hi, i never received the verifciation code on my phone i need an answer asap!",Account Access,M004
+T0634,"hello team, the app shows a loading spinner forever please advise",Technical Issue,M152
+T0635,"Hi, I hope you are well. My files fail to sync bewteen devices. I need an answer asap.",Technical Issue,M119
+T0636,does the premium plan include priority support,General Inquiry,M203
+T0637,"hi, i hope you are well. how does your referral program work please advise!",General Inquiry,M210
+T0638,,General Inquiry,M193
+T0639,"Hi support, please explain the extra fee on my latest invoice. Can someone look into this?",Billing Issue,M090
+T0640,"hi support, i see a 500 internal server error thank you in advance",Technical Issue,M116
+T0641,my username is not recognized by the system thank you in advance,Account Access,M037
+T0642,I NEVER RECEIVED THE VERIFICATION CODE ON MY PHONE I HAVE BEEN WAITING FOR A WHILE,Account Access,M004
+T0643,"Hello, the app logs me out and says my password is wrong. Let me know what to do next.",Account Access,M049
+T0644,Urgent: refund reuest for a duplicate transaction.,Billing Issue,M082
+T0645,I want to recover my account because I no longer have access to my old email. I need an answer asap.,Account Access,M007
+T0646,"hey, the login page keeps sending me back to the sign in screen please help",Account access,M016
+T0647,NEED HELP: I CANNOT LOG IN TO DOWNLOAD MY RECEIPT THANK YOU IN ADVANCE,Account Access,M050
+T0648,"HELLO TEAM, TWO FACTOR AUTHENTICATION KEEPS REJECTING MY CODE I NEED AN ANSWER ASAP",Account Access,M008
+T0649,"dear support team, the application keeps crashing waiting for your reply",Technical Issue,M111
+T0650,please help me recover my login details,Account Access,M031
+T0651,"Hi, I lost my authenticator app and cannot log in.",Account Acess,M018
+T0652,"Dear support team, my files fail to sync between devices. I have been waiting for a while.",Technical Issue,M119
+T0653,I was carged for an account I closed last month. Thank you in advance.,Billing Issue,M101
+T0654,need help: i am unable to sign in with my gogle account waiting for your reply,Account Access,M011
+T0655,"dear support team, i paid for the premium plan but my features are still locked waiting for your reply",Billing Issue,M107
+T0656,The integration with my calendar stopped working.,Technical Issue,M149
+T0657,i would like to recover my account because i no longer have access to my old email i need an answer asap,Account Access,M007
+T0658,  how  do i add another team member to my plan i need an answer asap! ,General Inquiry,M181
+T0659,MY ANNUAL SUBSCRIPTION WAS RENEWED WITHOUT MY PERMISSION WAITING FOR YOUR REPLY,Billing Issue,M075
+T0660,"Hi support, the search bar returns no results even though the data exists. Let me know what to do next.",Technical Issue,M121
+T0661,urgent: the checkout charged me and then gave an error i have been waiting for a while,Billing Issue,M108
+T0662,The integration with my calendar stopped working. Can someone look into this?,Technical Issue,M149
+T0663,"Hello, I was billed after I deleted my account.",billing,M109
+T0664,"Hi, I hope you are well. I would like to dispute a charge on my statement.",Billing,M077
+T0665,"hello team, my card has been charged but i did not receive a confirmation of payment let me know what to do next",Billing Issue,M087
+T0666,"HI SUPPORT, THERE IS AN UNKNOWN CHARGE ON MY BANK STATEMENT FROM YOUR COMPANY THANK YOU IN ADVANCE",Billing Issue,M067
+T0667,"Hello team, the website is not loading porperly. I need an answer asap.",Technical Issue,M112
+T0668,When will the new feature be released?,General Inquiry,M184
+T0669,Urgent: do you offer customer support on weekends?,General Inquiry,M199
+T0670,The page shows error 404 when I click on reports.,Technical Issue,M130
+T0671,I have a problem. It says my username or password is incorrect but I am sure they are right. Can someone look into this?,Account Access,M009
+T0672,The search bar returns no results even though the data exists.,Technical Issue,M121
+T0673,"hi there, i think someone else hacked my account and changed my password",Account Access,M014
+T0674,"Dear support team, the installment payment was deducted but not recorded. Please advise.",Billing Issue,M096
+T0675,I SEE A 500 INTERNAL SERVER ERROR,Technical Issue,M116
+T0676,I need to update my recovery email because I lost access to the old one. Waiting for your reply.,Account Access,M028
+T0677,"hi there, how can i recover my account if i forgot my username thank you in advance!",Account Access,M041
+T0678,i need to recover my account to access my billing details,Account Access,M052
+T0679,my annual subscripton was renewed without my permission,BILLING ISSUE,M075
+T0680,"Hi there, the error message says something went wrong please try again. I need an answer asap.",Technical Issue,M147
+T0681,WHERE CAN I DOWNLOAD MY INVOICES WAITING FOR YOUR REPLY,General Inquiry ,M215
+T0682,"  Hi,  I keep getting an invalid credenitals message. I have been waiting for a while. ",Account Access,M027
+T0683,The api returns an error when I send a request. Thank you in advance.,Technical Issue,M142
+T0684,THE LOGIN PAGE KEEPS SENDING ME BACK TO THE SIGN IN SCREEN,Account Access,M016
+T0685,"  Hi,  I want to recover my account because I no longer have acess to my old email. ",Account Access,M007
+T0686,i get a timeout error when i try to save my work,Technical Issue,M125
+T0687,"Hi, I can't reset my pin to get into my account. Waiting for your reply.",Account Access,M030
+T0688,  The  webste is not loading properly. Thanks. ,Technical Issue,M112
+T0689,Two factor authentication keeps rejecting my code.,Account Access,M008
+T0690,i have a problem. why was i billed a late fee i have been waiting for a while,Billing Issue,M078
+T0691,My data is not showing up after the update. I need an answer asap.,Technical Issue,M136
+T0692,"Dear support team, how do I reset my password? Please advise.",General Inquiry,M211
+T0693,  The  upload button does not work. Waiting for your reply. ,Technical Issue,M117
+T0694,"hi there, the invoice page shows a different amount than my card statement!",Billing Issue,M104
+T0695,I keep getting an invalid credentials message.,Account access,M027
+T0696,I am locked out of my profile. Please advise.,Account Access,M020
+T0697,"Hi there, what is your return policy? Can someone look into this?",General Inquiry,M183
+T0698,"hello team, my account was suspended and i can not sign in i have been waiting for a while",Account Access,M012
+T0699,"Hey, do you have an affiliate program?",General Inquiry,M195
+T0700,The login page keeps sending me back to the sign in screen. Can someone look into this?,Account Access,M016
+T0701,why was i charged a late fee thanks,Billing Issue,M078
+T0702,I was billed after I deleted my account. Thanks.,Billing Issue,M109
+T0703,the discount code was not applied to my total can someone look into this,Billing,M069
+T0704,"hi, my account says it is disabled for security reasons can someone look into this",Account Access,M024
+T0705,Urgent: someone tried to log in to my account and now it is locked. I need an answer asap.,Account Access,M036
+T0706,"hey, my account access was revoked without any notice please advise!",Account Access,M044
+T0707,"hi there, my credit card was declined even though it has enough balance i have been waiting for a while",Billing Issue,M064
+T0708,urgent: my card was charged and now my account shows the free plan let me know what to do next,Billing Issue,M103
+T0709,"hi, i cannot sign in to canecl my subscription please help",Account Access,M048
+T0710,Urgent: I think someone else hacked my account and changed my password. Please advise.,Account Access,M014
+T0711,"hi support, the error message says something went wrong please try again i need an answer asap!",Technical Issue,M147
+T0712,Need help: the app freezes when I open the settings page. I have been waiting for a while.,Technical Issue,M114
+T0713,"hello, clicking the submit button does nothing let me know what to do next",Technical Issue,M129
+T0714,I cannot verify my email address to finish signing in. Waiting for your reply.,Account Access,M015
+T0715,"hi support, please refund the charge from yesterday waiting for your reply!",BILLING ISSUE,M063
+T0716,The page keeps refreshing and I lose everything I typed. Waiting for your reply.,technical issue,M145
+T0717,"Hello team, what is the process to bceome a verified seller? Let me know what to do next.",General Inquiry,M196
+T0718,"Hi support, the notification feature stopped working. Waiting for your reply.",Technical Issue,M120
+T0719,"to whom it may concern, where can i find the terms and conditions thank you in advance",General Inquiry,M200
+T0720,"Hey, my account access was revoked without any notice. Can someone look into this?",Account Access,M044
+T0721,"hi, i hope you are well. how do i add another team member to my plan i have been waiting for a while",General Inquiry,M181
+T0722,how do i update my ntoification preferences,General Inquiry,M198
+T0723,"DEAR SUPPORT TEAM, I WAS CHARGED TWICE FOR MY MONTHLY SUBSCRIPTION THANK YOU IN ADVANCE",Billing Issue,M056
+T0724,"good morning, i am getting a message that my session expired and i can't log back in i need an answer asap",Account Access,M034
+T0725,"Hey, where can I find your privacy policy? Can someone look into this?",General Inquiry,M170
+T0726,"Good morning, I enabled two step verfication and now I can't get in. Can someone look into this?",Account Access,M039
+T0727,i have a problem. my account access was revoked without any notice let me know what to do next,Account Access,M044
+T0728,"hey, how do i unlock my acconut waiting for your reply!",Account Access,M017
+T0729,is there a mobile app available for your service can someone look into this!,General Inquiry,M171
+T0730,"Hi there, the bank deducted the money but my subscription is still not active.",Billing Issue,M097
+T0731,"hi, i hope you are well. someone tried to log in to my account and now it is locked thank you in advance!",Account Access,M036
+T0732,"to whom it may concern, the dropdown menu does not open can someone look into this",Technical Issue,M153
+T0733,"Hello, the website works on chrome but crashes on firefox. Thank you in advance.",Technical Issue,M151
+T0734,"Hi support, I am unable to sign in with my google account. I need an answer asap.",Account Access,M011
+T0735,I think someone else hcaked my account and changed my password. Let me know what to do next.,Account Access,M014
+T0736,i have a problem. i see a 500 internal server error waiting for your reply,Technical Issue,M116
+T0737,My account has been locked after too many login attempts. Please help.,Account Access,M005
+T0738,"hi, i hope you are well. i found a bug that deletes my draft when i switch tabs!",Technical Issue,M154
+T0739,I need to update my payment method on file. Thanks.,Billing Issue,M065
+T0740,"Hello, my credit card was declined even thuogh it has enough balance.",Billing Issue,M064
+T0741,"hi support, my card was charegd and now my account shows the free plan",Billing Issue,M103
+T0742,"good morning, the search bar returns no results even though the data exists i have been waiting for a while",Technical Issue,M121
+T0743,The verification code page keeps loading forever.,Technical Issue,M160
+T0744,"good morning, what are your operating hours please advise",General Inquiry,M168
+T0745,"Hi, my dark mode setting resets every time I restart the app. Please advise.",Technical Issue,M143
+T0746,"hi support, my account was suspended and i am unable to sign in waiting for your reply",Account Access,M012
+T0747,"hi, the reset pssword link has expired",Account access,M013
+T0748,"Good morning, the page shows error 404 when I click on reports. Can someone look into this?",Technical Issue,M130
+T0749,My account was suspended and I am unable to sign in. Can someone look into this?,,M012
+T0750,NEED HELP: I WAS BILLED FOR A PLAN I NEVER SUBSCRIBED TO,Billing Issue,M066
+T0751,"Hi there, can I use your service in other countries?",General Inquiry,M175
+T0752,"GOOD MORNING, THE BANK DEUCTED THE MONEY BUT MY SUBSCRIPTION IS STILL NOT ACTIVE PLEASE ADVISE",Billing Issue,M097
+T0753,"hello team, the chat feature is lagging and messages are delayed i have been waiting for a while",Technical Issue,M135
+T0754,the website works on chrome but crashes on firefox,Technical Issue,M151
+T0755,"Hey, please refund the charge from yesterday.",Billing Issue,M063
+T0756,"Hey, I need a copy of my last three invoices.",Billing Issue,M093
+T0757,the website is not loading properly please advise!,Technical Issue,M112
+T0758,The mobile app shows a blank white screen. Can someone look into this?,Technical Issue,M124
+T0759,what are your operating hours,General Inquiry,M168
+T0760,urgent: i want a rfund for my last payment let me know what to do next,Billing Issue,M058
+T0761,"Hi, I hope you are well. Do you offer discounts for annual plans? I need an answer asap.",General Inquiry,M189
+T0762,the mobile app is draining my battery and running slowly i need an answer asap,TECHNICAL ISSUE,M128
+T0763,my data is not showing up after the update i have been waiting for a while,Technical Issue,M136
+T0764,"hi support, i can't verify my email address to finish signing in thanks",Account Access,M015
+T0765,I see two identical transactions for the same order. Thank you in advance.,Billing Issue,M088
+T0766,"Hello, the rpeort generation never finishes.",Technical Issue,M150
+T0767,"dear support team, how can i check my billing history waiting for your reply!",General Inquiry,M212
+T0768,"Hello, the chat feature is lagging and messages are delayed. I have been waiting for a while.",Technical Issue,M135
+T0769,"hey, it says my usrname or password is incorrect but i am sure they are right i need an answer asap",Account Access,M009
+T0770,"Hi support, how can I recover my account if I forgot my username? I have been waiting for a while.",Account Access,M041
+T0771,Need help: the application closes by itself after a few seconds. Please help.,Technical Issue,M139
+T0772,I have a problem. I cannot get past the captcha when tryng to sign in. Waiting for your reply.,Account Access,M035
+T0773,"Hi, I hope you are well. My login credentials are rejected on the mobile app but work elsewhere. Please advise.",Account Access,M032
+T0774,"hi there, i can't change my password because the old password is rejected",Account Access,M021
+T0775,Do you plan to add a dark mode? Thank you in advance.,General Inquiry,M208
+T0776,"HI THERE, I CAN'T OPEN MY PROFILE BECAUSE THE VERIFICATION STEP FAILS THANKS",Account Access,M054
+T0777,How do I unlock my account? Please advise.,Account Access,M017
+T0778,urgent: the invoice pdf will not download please advise,Technical Issue,M158
+T0779,Someone tried to log in to my account and now it is locked. Can someone look into this?,Account Access,M036
+T0780,"dear support team, is it possible to use the app offline",General Inquiry,M216
+T0781,"Hi there, I cannot access my account even after resetting my password. Please advise.",Account Access,M002
+T0782,"Hi, I want to update my payment method on file. I need an answer asap.",Billing Issue,M065
+T0783,i upgraded my account but the payment did not go through,Billing Issue,M102
+T0784,my username is not recognized by the system can someone look into this!,Account Access,M037
+T0785,urgent: i need to cancel my subscription and get my money back please help,Billing Issue,M085
+T0786,need help: i was billed twice for my monthly subscription,Billing Issue,M056
+T0787,"To whom it may concern, the download gets stuck at 99 percent. Can someone look into this?",Technical Issue,M131
+T0788,when will the new feature be released please help!,General Inquiry,M184
+T0789,I HAVE A PROBLEM. I PAID WITH PAYPAL AND THE TRANSACTION IS STILL PNEDING,Billing Issue,M080
+T0790,how many users can i add to the standard plan i need an answer asap,General Inquiry,M193
+T0791,i have a problem. pages are loading very slowly today,Technical Issue,M115
+T0792,I was billed for a plan I never susbcribed to. Let me know what to do next.,Billing Issue,M066
+T0793,need help: the invoice page shows a different amount than my card statmeent,Billing Issue,M104
+T0794,"Dear support team, can I integrate your product with other tools?",General Inquiry,M204
+T0795,"  To  whom it may concern, I am unable to change my password because the old password is rejected. Thanks. ",Account Access,M021
+T0796,Urgent: my pamyent went through but my order shows as unpaid. Let me know what to do next.,Billing Issue,M072
+T0797,"hey, do you offer a student discount thank you in advance",General Inquiry,M169
+T0798,Payment was taken but the application still says my trial expired.,Billing Issue,M106
+T0799,what is the maximum file size i can upload i need an answer asap,General Inquiry,M205
+T0800,"Hi support, I was charged for an extra user I never added. Please help.",Billing Issue,M105
+T0801,"Hello team, why was I charged a late fee?",Billing Issue ,M078
+T0802,sign in with facebook is not letting me into my account can someone look into this,Account Access,M026
+T0803,Need help: how long does it take to process a refund? Let me know what to do next.,General Inquiry,M217
+T0804,can i get a refund because i accidentally bought the premium plan thank you in advance,Billing Issue,M100
+T0805,"hello, clicking the submit button does nothing can someone look into this",Technical Issue,M129
+T0806,"Hi there, the error message says something went wrong please try again. Please help.",Technical Issue,M147
+T0807,which browsers do you support,General Inquiry,M188
+T0808,"Hi support, there is a bug in the export to pdf feature. I need an answer asap.",Technical Issue,M123
+T0809,"to whom it may concern, my account got logged out and now it asks for a verification code that i do not have thank you in advance",Account Access,M040
+T0810,"Hey, I am unable to access my account even after resetting my password.",Account Access,M002
+T0811,"Hello, the payment page shows an error when I enter my card details. Thank you in advance.",Technical Issue,M157
+T0812,"Hi, the installment payent was deducted but not recorded. Waiting for your reply.",Billing Issue,M096
+T0813,the website crashes when i open my account settings,Technical Issue,M162
+T0814,"Hello, I need to recover my account to access my billing details. Let me know what to do next.",Account Access,M052
+T0815,"Hello, the wesite is not loading properly. Please help.",Technical Issue,M112
+T0816,"dear support team, the api returns an error when i send a request thank you in advance",Technical Issue,M142
+T0817,"GOOD MORNING, I CANNOT SIGN IN TO CANCEL MY SUBSCRIPTION LET ME KNOW WHAT TO DO NEXT",Account Access,M048
+T0818,The audio is out of sync in the video calls. I have been waiting for a while.,Technical Issue,M148
+T0819,  the  subscription page is not loading let me know what to do next! ,Technical Issue,M161
+T0820,"hi there, the login page crashes when i click sign in thanks",Technical Issue,M156
+T0821,my username is not recognized by the system please help,Account Access,M037
+T0822,Need help: do you have a user guide or documentation? Can someone look into this?,General Inquiry,M185
+T0823,I cannot open my profile because the verification step fails. Can someone look into this?,Account Access,M054
+T0824,"Hi there, the pasword reset page shows a server error. I have been waiting for a while.",Technical Issue,M159
+T0825,"Good morning, my data is not showing up after the update.",Technical Issue,M136
+T0826,i cannot change my password because the old password is rejected please help,Account Access,M021
+T0827,the payment failed but the money was deducted from my account please advise,Billing Issue,M076
+T0828,"DEAR SUPPORT TEAM, THE PASSWORD RESET PAGE SHOWS A SERVER ERROR LET ME KNOW WHAT TO DO NEXT",Technical Issue,M159
+T0829,"Hi support, there is a glitch where the buttons overlap on the screen. I have been waiting for a while.",Technical Issue,M138
+T0830,"Hi there, the payment page shows an error when I enter my card dteails.",Technical Issue,M157
+T0831,  where  can i download my invoices let me know what to do next! ,General Inquiry,M215
+T0832,"Hi support, please refund the charge from yesterday. Please advise.",Billing Issue,M063
+T0833,"hi support, the payment failed but the money was deducted from my account thanks",Billing Issue,M076
+T0834,do you offer a student discount can someone look into this,General Inquiry,M169
+T0835,"To whom it may concern, account verification failed and I cannot continue to log in.",Account Access,M033
+T0836,The password reset page shows a server error.,Technical Issue,M159
+T0837,"Dear support team, account verification failed and I cannot continue to log in. Let me know what to do next.",Account Access,M033
+T0838,"To whom it may concern, when will the new feature be releaed? Thank you in advance.",General Inquiry,M184
+T0839,"hi, do you charge for extra storage!",General Inquiry,M219
+T0840,"hi there, please help me recover my login details",Account Access,M031
+T0841,"Hi there, my account was suspended and I can't sign in. Waiting for your reply.",Account Access,M012
+T0842,the otp code expires bfeore i can type it thanks,Account Access,M022
+T0843,"Hi, the upload button does not work.",Tech Issue,M117
+T0844,"Hi support, the mobile app shows a blank white screen. I need an answer asap.",Technical Issue,M124
+T0845,Urgent: can you tell me more about your enterprise options? Let me know what to do next.,General Inquiry,M182
+T0846,"Hi, the installment payment was deducted but not recorded. Thank you in advance.",Billing Issue,M096
+T0847,the app freezes on the billing screen can someone look into this,Technical Issue,M163
+T0848,"Good morning, I paid with paypal and the transaction is still pending. Please help.",Billing Issue,M080
+T0849,Urgent: I cannot attach files because the uploader keeps fialing.,Technical Issue,M140
+T0850,I am locked out of my profile. I have been waiting for a while.,Account Access,M020
+T0851,"Hello, the system went down and I am unable to use any features.",Technical Issue,M155
+T0852,the app crashes as soon as i open it i need an answer asap,Technical Issue,M118
+T0853,"Hi support, my subscription renewal was charged incorrectly. Can someone look into this?",Billing Issue,M059
+T0854,the checkout page crashes before i can finsih can someone look into this,Technical Issue,M141
+T0855,"to whom it may concern, i need a tax invoice for my company",Billing Issue,M073
+T0856,"hi there, do you offer discounts for annual plans waiting for your reply",General Inquiry,M189
+T0857,i have a problem. i need a tax invoice for my company waiting for your reply,Billing Issue,M073
+T0858,The api returns an error when I send a request. Waiting for your reply.,Technical Issue,M142
+T0859,I cannot sign in to download my reecipt. Please help.,account access,M050
+T0860,I was charged twice for my monthly subscription. Please advise.,Billing Issue,M056
+T0861,I forgot my password and cannot sign in. Let me know what to do next.,Account Access,M001
+T0862,"hi, i need to recover my account to access my billing details",Account Access,M052
+T0863,"hi, i hope you are well. my files fail to sync between devices i have been waiting for a while",Technical Issue,M119
+T0864,How do I reset my password? Waiting for your reply.,General Inquiry,M211
+T0865,my refund has not arrived yet after two weeks waiting for your reply,Billing Issue,M068
+T0866,Do you have a user guide or documentation? Thanks.,General Inquiry,M185
+T0867,It says my username or password is incorrect but I am sure they are right.,Account Access,M009
+T0868,the refund was only partial and i need the remaining aomunt i need an answer asap,Billing Issue,M092
+T0869,"HI THERE, HOW DO I CHANGE MY PROFILE PICTURE LET ME KNOW WHAT TO DO NEXT",General Inquiry,M190
+T0870,How do I get a certificate after completing a course?,General Inquiry,M202
+T0871,Can I scheule a demo of your product? Please help.,General Inquiry,M197
+T0872,"Dear support team, I do not remember the email I used to register.",Account Access,M025
+T0873,"To whom it may concern, I want to update my transaction method on file.",Billing Issue,M065
+T0874,Urgent: I lost my authenticator app and can not log in. Thank you in advance.,Account Access,M018
+T0875,The application will not install on my andoid phone.,Technical Issue,M134
+T0876,"Hello team, the payment failed but the money was deducted from my account. Please help.",Billing Issue,M076
+T0877,"HI, THERE IS A BUG IN THE EXPORT TO PDF FEATURE I NEED AN ANSWER ASAP",Technical Issue,M123
+T0878,"Hello, I upgraded my account but the payment did not go throguh. Waiting for your reply.",Billing Issue,M102
+T0879,"To whom it may concern, the reset password link has expired. Can someone look into this?",account access,M013
+T0880,I HAVE A PROBLEM. HOW OFTEN DO YOU RELEASE UPDATES LET ME KNOW WHAT TO DO NEXT,General Inquiry,M218
+T0881,Sign in with facebook is not letting me into my account.,Account Access,M026
+T0882,The dashboard charts are not displaying correctly. Can someone look into this?,Technical Issue,M126
+T0883,"hi, i hope you are well. there is a glitch where the buttons overlap on the screen can someone look into this!",Technical Issue,M138
+T0884,URGENT: I RECIEVE AN ERROR EVERY TIME I SUBMIT A FORM CAN SOMEONE LOOK INTO THIS,Technical Issue,M113
+T0885,"good morning, i have not received my invoice for this month thanks",Billing Issue,M060
+T0886,"Hey, someone tried to sign in to my account and now it is locked. I have been waiting for a while.",Account Access,M036
+T0887,"Hello, I changed my phone nmber and now I can't get the login code.",Account Access,M010
+T0888,pages are loading very slowly today please help,Technical Issue,M115
+T0889,My security question answer is not being accepted. Thanks.,Account Access,M019
+T0890,i cannot authenticate with my fingerprint anymore and password login also fails thank you in advance,Account Access,M043
+T0891,"Good morning, an error appears every time I try to open my profile. I have been waiting for a while.",Technical Issue,M165
+T0892,"Hello, I am loced out of my account and cannot check my payment history. Waiting for your reply.",Account Access,M047
+T0893,"Hi there, what should I do if I would like to change my username? Please help.",General Inquiry,M220
+T0894,"Hello team, is there a limit on the number of projects I can create?",General Inquiry,M207
+T0895,"dear support team, my transaction went through but my order shows as unpaid",Billing Issue,M072
+T0896,"Hello team, the application closes by itself after a few seconds.",Technical Issue,M139
+T0897,Urgent: my files fail to sync between devices.,Technical Issue,M119
+T0898,"  hi,  after the update i cannot sign in and it says invalid credentials i have been waiting for a while ",Account Access,M053
+T0899,"Hi, can you send me a receipt for my payment? Thanks.",Billing Issue,M071
+T0900,"  Dear  support team, is there a limit on the number of porjects I can create? I need an answer asap. ",General Inquiry,M207
+T0901,"hi, i hope you are well. the app logs me out and says my passwrod is wrong waiting for your reply",Account Access,M049
+T0902,"To whom it may concern, the amount on my invoice is different from what I agreed to pay. Waiting for your reply.",Billing Issue,M061
+T0903,"hello, my account says it is disabled for security reasons please advise",Account Access,M024
+T0904,Need help: my account has been locked after too many sign in attempts.,Account Access,M005
+T0905,You charged me after my free trial ended without any warning. Waiting for your reply.,Billing Issue,M074
+T0906,"hello team, i need to update my recovery email because i lost access to the old one please help",Account Access,M028
+T0907,"To whom it may concern, can I integrate your product with other tools? Can someone look into this?",General Inquiry,M204
+T0908,"HELLO TEAM, WHERE CAN I FIND THE TERMS AND CONDTIONS WAITING FOR YOUR REPLY",General Inquiry,M200
+T0909,Where can I find the terms and conditions?,General Inquiry,M200
+T0910,Urgent: I do not remember the email I used to register. Waiting for your reply.,Account Access,M025
+T0911,"dear support team, my accunt says it is disabled for security reasons thank you in advance!",Account Access,M024
+T0912,I was charged for an upgrade I did not request. Waiting for your reply.,Billing Issue,M094
+T0913,"HI SUPPORT, I DO NOT REMEMBER THE EMAIL I USED TO REGISTER PLEASE ADVISE",Account Access,M025
+T0914,My annual subscription was renewed without my permission. Please help.,Billing Issue,M075
+T0915,"dear support team, i was billed in the wrong currency i have been waiting for a while",Billing Issue,M091
+T0916,"Hey, where can I download my invoices? Waiting for your reply.",General Inquiry,M215
+T0917,  The  download gets stuck at 99 percent. Can someone look into this? ,Technical Issue,M131
+T0918,  Can  you send me a receipt for my payment? Can someone look into this? ,Billing Issue,M071
+T0919,I am unable to sign in with my google account. Thank you in advance.,Account Access,M011
+T0920,"Dear support team, what features are included in the pro plan?",General Inquiry,M179
+T0921,"Hey, my subscription fee increased and I was not informed. Can someone look into this?",Billing Issue,M084
+T0922,"hi there, the checkout charged me and then gave an error",Billing Issue,M108
+T0923,I was charged for an upgrade I did not request. Please help.,Billing Issue,M094
+T0924,"hello, the search bar returns no results even though the data exists thanks",Technical Issue,M121
+T0925,I am gtting a message that my session expired and I am unable to log back in. Please advise.,Account Access,M034
+T0926,I was charged for an extra user I never added. Please advise.,Billing Issue,M105
+T0927,"hi, please help me recover my login details thank you in advance",Account Access,M031
+T0928,Need help: my account says it is disabled for security reasons. Please advise.,Account Access,M024
+T0929,My security question answer is not being accepted. Let me know what to do next.,Account Access,M019
+T0930,The system went down and I can't use any features.,Technical Issue,M155
+T0931,"GOOD MORNING, MY LOGIN CREDENTIALS ARE REJECTED ON THE MOBILE APP BUT WORK ELSEWHERE PLEASE ADVISE",Account Access,M032
+T0932,do you have an offcie in my city waiting for your reply,General Inquiry,M174
+T0933,Urgent: I keep getting an invalid credentials message.,Account Access,M027
+T0934,the password reset email never arrives in my inbox can someone look into this,Account Access,M006
+T0935,my debit card was billed after i remoed it from my account let me know what to do next,Billing Issue,M099
+T0936,"To whom it may concern, the login page keeps sending me back to the sign in screen. Waiting for your reply.",Account Access,M016
+T0937,the password reset email never arrives in my inbox waiting for your reply,Account Access,M006
+T0938,"HEY, REFUND REQUST FOR A DUPLICATE TRANSACTION CAN SOMEONE LOOK INTO THIS",Billing Issue,M082
+T0939,My data is not showing up after the update.,,M136
+T0940,Can you tell me more about your enterprise options? Thank you in advance.,General Inquiry,M182
+T0941,"Hi, is it possible to use the application offline? Thanks.",General enquiry,M216
+T0942,I was overcharged on my last bill. Thank you in advance.,Billing Issue,M070
+T0943,"Hi there, there is an unknown charge on my bank statement from your company. Thank you in advance.",Billing Issue,M067
+T0944,the application is draining my battery and running slowly can someone look into this,Technical Issue,M128
+T0945,I have a problem. I never received the verification code on my phone. I need an answer asap.,Account Access,M004
+T0946,need help: there is a glitch where the buttons overlap on the screen thank you in advance,technical issue,M138
+T0947,My dark mode setting reests every time I restart the app. Let me know what to do next.,Technical Issue,M143
+T0948,"hello, i changed my phone number and now i can't get the login code thank you in advance",Account Access,M010
+T0949,The site layout is broken on my phone. I need an answer asap.,Technical Issue,M127
+T0950,how do i add another team member to my plan i have been waiting for a while!,General Inquiry,M181
+T0951,"Hello team, after the update I am unable to sign in and it says invalid credentials.",Account Access,M053
+T0952,i need a tax invoice for my cmpany let me know what to do next!,Billing Issue,M073
+T0953,"To whom it may concern, the video keeps buffering and stops playing. Can someone look into this?",Technical Issue,M122
+T0954,"Hello team, can I transfer my subscription to someone else? I have been waiting for a while.",General Inquiry,M191
+T0955,I am unale to sign in on my new phone. I have been waiting for a while.,Account Access,M055
+T0956,"To whom it may concern, I was charged for an extra user I never added.",Billing Issue,M105
+T0957,my card was charged and now my account shows the free plan,Billing Issue,M103
+T0958,"To whom it may concern, do you have an affiliate program? Please advise.",General Inquiry,M195
+T0959,"to whom it may concern, i would like to update my payment method on file i need an answer asap",Billing Issue,M065
+T0960,"hi support, i need to reset my password but i no longer have the registered phone number",Account Access,M038
+T0961,"Hello team, I am unable to sign in with my google account. I have been waiting for a while.",Account Access,M011
+T0962,The download gets stuck at 99 percent. Thank you in advance.,Technical Issue,M131
+T0963,I am getting a message that my session expired and I cannot log back in.,Account Access,M034
+T0964,"Hi support, my credit card was declined even though it has enough balance. Thank you in advance.",Billing Issue,M064
+T0965,My payment was deducted twice. Please advise.,Billing Issue,M057
+T0966,"  Hi  support, I see two identical transactions for the same order. Thank you in advance. ",Billing Issue,M088
+T0967,sign in with facebook is not letting me into my account please advise!,Account Access,M026
+T0968,"Dear support team, the verification code is not working. I need an answer asap.",Account Access,M003
+T0969,"good morning, can i transfer my subscription to someone else!",General Inquiry,M191
+T0970,"Hello team, the audio is out of sync in the video calls. Thanks.",TECHNICAL ISSUE,M148
+T0971,"To whom it may concern, the app logs me out and says my password is wrong. I have been waiting for a while.",Account Access,M049
+T0972,"  Hello,  the app is not compatible with my new operating system version. Please help. ",Technical Issue,M144
+T0973,Need help: the dashboard charts are not displaying correctly.,Technical Issue,M126
+T0974,The cupon I used did not reduce my bill. I have been waiting for a while.,Billing Issue,M086
+T0975,Need help: it says my username or pasword is incorrect but I am sure they are right. Let me know what to do next.,Account Access,M009
+T0976,how do i add another team member to my plan please advise!,General Inquiry,M181
+T0977,"HI, I ENABLED TWO STEP VERIFICATION AND NOW I CANNOT GET IN THANKS",ACCOUNT ACCESS,M039
+T0978,i have a problem. where can i find your privcay policy can someone look into this!,General Inquiry,M170
+T0979,,Technical Issue,M125
+T0980,"Good morning, the payment page shows an error when I enter my card details. Thank you in advance.",Technical Issue,M157
+T0981,"hello team, i would like to know more about your pricing tiers please advise",General enquiry,M209
+T0982,My account got logged out and now it asks for a veirfication code that I do not have. Thanks.,Account Access,M040
+T0983,"Good morning, the website crashes when I open my account settings. Please advise.",Technical Issue,M162
+T0984,"Dear support team, can I get a refund because I accidentally bought the premium plan.",Billing Issue ,M100
+T0985,"Hi there, after the update I cannot sign in and it says invalid credentials. Thanks.",Account Access,M053
+T0986,Need help: can I integrate your product with other tools? I have been waiting for a while.,General Inquiry,M204
+T0987,"Dear support team, the password reset email never arrives in my inbox. Please help.",Account Access,M006
+T0988,"  to  whom it may concern, payment was taken but the application still says my trial expired i have been waiting for a while ",Billing Issue,M106
+T0989,"good morning, do you have an affiliate program waiting for your reply",General Inquiry,M195
+T0990,"hello, my payment receipt shows the wrong name thanks",BILLING ISSUE,M095
+T0991,"Dear support team, what languages does your platform support?",General Inquiry,M192
+T0992,i have a problem. how do i update my notification preferences let me know what to do next,General Inquiry,M198
+T0993,"dear support team, i am unbale to attach files because the uploader keeps failing please advise!",Technical Issue,M140
+T0994,"hello, my bill shows a charge for a service i did not use let me know what to do next!",Billing Issue,M079
+T0995,"Hello, how can I ugrade my plan? Can someone look into this?",General Inquiry,M167
+T0996,my debit card was billed after i removed it from my account!,Billing Issue,M099
+T0997,"Hi, payment was taken but the mobile app still says my trial expired. Thanks.",Billing Issue ,M106
+T0998,"Hi support, I need to update my recovery email because I lost access to the old one. Thanks.",Account Access,M028
+T0999,"hi, i hope you are well. the software thrws an exception after the latest update let me know what to do next",Technical Issue,M132
+T1000,I WAS BILLED FOR A PLAN I NEVER SUBSCRIBED TO I NEED AN ANSWER ASAP,Billing Issue,M066
+T1001,i get a timeout error when i try to save my work i have been waiting for a while!,Technical Issue,M125
+T1002,my transaction was deducted twice,Billing Issue,M057
+T1003,"Hi support, the bank deducetd the money but my subscription is still not active. I have been waiting for a while.",Billing Issue,M097
+T1004,I was billed after I deleted my account. Thank you in advance.,Billing Issue,M109
+T1005,"Hello, are you open on public holidyas? Thank you in advance.",General Inquiry,M186
+T1006,"Hey, I was charged for an extra user I never added. Let me know what to do next.",Billing Issue,M105
+T1007,I have not reecived my invoice for this month.,Billing Issue,M060
+T1008,i cannot open my profile because the verification step fails please advise,Account Access,M054
+T1009,"Hello team, my subscription renewal was charged incorrectly.",Billing Issue,M059
+T1010,"Good morning, I am unable to sign in with my google account. I need an answer asap.",Account Access,M011
+T1011,"Good morning, is it possible to use the app offline? Waiting for your reply.",General Inquiry,M216
+T1012,"Hello, the sign in button is not responding on mobile.",Technical Issue,M164
+T1013,My payment went through but my order shows as unpaid. Can someone look into this?,Billing Issue,M072
+T1014,I have a problem. The applcation crashes as soon as I open it. Waiting for your reply.,Technical Issue,M118
+T1015,i need to update my recovery email because i lost access to the old one thanks,Account access,M028
+T1016,How do I cancel my subscription? Please help.,General Inquiry,M213
+T1017,my monthly payment keeps getting declined by your system i need an answer asap!,Billing Issue,M089
+T1018,"hi, i hope you are well. how do i unlock my account",Account Access,M017
+T1019,NEED HELP: I HAVE NOT RECEIVED MY INVOICE FOR THIS MONTH WAITING FOR YOUR REPLY,Billing Issue,M060
+T1020,"To whom it may concern, the coupon I used did not reduce my bill. Waiting for your reply.",Billing Issue,M086
+T1021,"Hi, I hope you are well. The application closes by itself after a few seconds.",Technical Issue,M139
+T1022,The software throws an exception after the latest update.,Technical Issue,M132
+T1023,urgent: my card has been charged but i did not receive a confirmation of payment please advise!,Billing Issue,M087
+T1024,"hi, can you explain how your pricing works thanks!",General Inquiry,M214
+T1025,"Dear support team, the reset password link has expired. I have been waiting for a while.",Account Access,M013
+T1026,"hi, i hope you are well. the video keeps buffering and stops playing",Technical Issue,M122
+T1027,The verification code page keeps loading forever. I have been waiting for a while.,Technical Issue,M160
+T1028,Can you explain how your pricing works? Thank you in advance.,General Inquiry,M214
+T1029,"Good morning, the checkout charged me and then gave an error. I have been waiting for a while.",Billing Issue,M108
+T1030,"hey, my payment went through but my order shows as unpaid i have been waiting for a while",Billing Issue,M072
+T1031,i cannot access my account even after resetting my password please help!,Account Access,M002
+T1032,"Good morning, my transaction was deducted twice. Please help.",Billing Issue,M057
+T1033,How can I recover my account if I forgot my username?,Account Access,M041
+T1034,My debit card was charged after I removed it from my account.,Billing Issue,M099
+T1035,Need help: can I use your service in other countries? I have been waiting for a while.,General Inquiry,M175
+T1036,i would like to know more about your pricing tiers let me know what to do next,General Inquiry,M209
+T1037,"hi, my debit card was charged after i removed it from my account please help",Billing Issue,M099
+T1038,I have a problem. The video keeps buffering and stops playing. Thanks.,Technical Issue,M122
+T1039,I would like to regain access to my deactivated account. Thanks.,Account Access,M023
+T1040,the mobile app is draining my battery and running slowly waiting for your reply,Technical Issue,M128
+T1041,"Hi, I hope you are well. How can I upgrade my plan? Please advise.",General Inquiry,M167
+T1042,"Good morning, my username is not recognized by the system. Let me know what to do next.",Account Access,M037
+T1043,"To whom it may concern, I can't sign in to cancel my subscription. Thanks.",Account Access,M048
+T1044,"Dear support team, I would like to know more about your pricing tiers. Please advise.",general inquiry,M209
+T1045,"hi support, the integration with my calendar stopped worikng let me know what to do next",Technical Issue,M149
+T1046,You charged me after my free trial ended without any warnnig. Can someone look into this?,Billing Issue,M074
+T1047,"hello, the printing function is not working from the web portal",Technical Issue,M146
+T1048,I have a problem. I want my money back because the app kept failing. Can someone look into this?,Billing Issue,M110
+T1049,"Hello team, what languages does your platform support? I need an answer asap.",General Inquiry,M192
+T1050,"Hi, I hope you are well. I was billed after I deleted my account. Waiting for your reply.",Billing Issue,M109
+T1051,the invoice pdf will not download let me know what to do next!,Technical Issue,M158
+T1052,My annual subscription was renewed wthout my permission.,Billing Issue,M075
+T1053,"Hello team, I never received the verification code on my phone. Please advise.",Account Access,M004
+T1054,"Hello team, my account is blocked so I cannot submit the form. Let me know what to do next.",Account Access,M051
+T1055,urgent: what happens to my data if i cancel my plan,General Inquiry,M201
+T1056,I have a problem. The app logs me out and says my password is wrong. Please advise.,Account Access,M049
+T1057,Urgent: I cancelled my subscription but you still billed my card. Waiting for your reply.,Billing Issue,M062
+T1058,I have a problem. My refund has not arrived yet after two weeks. Can someone look into this?,Billing Issue,M068
+T1059,My login credentials are rejected on the mobile app but work elsewehre. Can someone look into this?,Account Access,M032
+T1060,"Hello team, the download gets stuck at 99 percent. Thank you in advance.",Technical Issue,M131
+T1061,"Hey, where can I find your privacy policy? Can someone look into this?",General Inquiry,M170
+T1062,I have a problem. The page keeps refreshing and I lose everything I typed.,Technical Issue,M145
+T1063,Do you charge for extra stroage?,General Inquiry,M219
+T1064,"good morning, i think someone else hacked my account and changed my password thank you in advance!",ACCOUNT ACCESS,M014
+T1065,"Hello team, the page keeps refreshing and I lose everything I typed. I need an answer asap.",Technical Issue,M145
+T1066,"hi, i hope you are well. can i get a refund because i accidentally bought the premium plan please help",Billing Issue,M100
+T1067,my dark mode setting resets every time i restart the app please advise,Technical Issue,M143
+T1068,The otp code expres before I can type it. Can someone look into this?,Account Access,M022
+T1069,"Hi, which browers do you support? Can someone look into this?",General enquiry,M188
+T1070,My account was suspended and I can't sign in. Thanks.,Account Access,M012
+T1071,i receive an error every time i submit a form i need an answer asap,Technical Issue,M113
+T1072,The price I was billed is higher than the price on your website. Thank you in advance.,Billing Issue,M083
+T1073,"hello team, i was charged for an account i closed last month thank you in advance",Billing Issue,M101
+T1074,"hi support, do you provide traiing for new users",General Inquiry,M180
+T1075,"Hi, I hope you are well. I was overcharged on my last bill. I need an answer asap.",Billing Issue,M070
+T1076,"Hey, I paid with paypal and the transaction is still pending. Please help.",Billing Issue,M080
+T1077,"Hi there, pages are loading very slowly today.",Technical Issue,M115
+T1078,You charged me after my free trial ended without any warning. I have been waiting for a while.,Billing Issue,M074
+T1079,i was charged in the wrong curency please help,Billing Issue,M091
+T1080,what is the process to become a verified seller i have been waiting for a while,General Inquiry,M196
+T1081,"Dear support team, I receive an error every time I submit a form.",Technical Issue,M113
+T1082,how do i unlock my account i have been waiting for a while,Account Access,M017
+T1083,"Hello team, payment was taken but the app still says my trial expired. Let me know what to do next.",Billing Issue,M106
+T1084,The sysem went down and I cannot use any features. Thank you in advance.,Technical Issue,M155
+T1085,I have a problem. My files fail to sync between devices. Please advise.,Technical Issue,M119
+T1086,Need help: I lost my authenticator app and cannot log in. Can someone look into this?,Account Access,M018
+T1087,i was charged for an upgrade i did not request can someone look into this!,Billing Issue,M094
+T1088,  I  was charged in the wrong currency. ,Billing Issue,M091
+T1089,"Hello, after the update I can not sign in and it says invalid credentials. Let me know what to do next.",Account Access,M053
+T1090,"  Hello  team, I enabled two step verification and now I cannot get in. ",Account Access,M039
+T1091,"Hi, I was charged for an upgrade I did not request. Waiting for your reply.",Billing Issue,M094
+T1092,the app will not instll on my android phone thank you in advance,Technical Issue,M134
+T1093,"To whom it may concern, the app crashes as soon as I open it.",Technical Issue,M118
+T1094,,Tech Issue,M124
+T1095,I have a problem. I would like to recover my account because I no longer have acess to my old email.,Account Access,M007
+T1096,How do I become a partner or reseller? Waiting for your reply.,General Inquiry,M187
+T1097,"Hi there, the api returns an error when I send a request. I need an answer asap.",Technical Issue,M142
+T1098,Urgent: the dashboard charts are not displaying correctly. Thanks.,Technical Issue,M126
+T1099,"Hi, the application keeps crashnig. Thanks.",Technical Issue,M111
+T1100,I forgot my passwrod and cannot sign in. Let me know what to do next.,Account Access,M001
+T1101,"HELLO TEAM, THE MOBILE APP IS NOT COMPATIBLE WITH MY NEW OPERATING SYSTEM VERSION PLEASE HELP",Technical Issue,M144
+T1102,"Hello, do you offer discounts for annual plans? Please help.",General Inquiry,M189
+T1103,"hello team, i need to reset my password but i no longer have the registered phone number thanks",Account Access,M038
+T1104,what services do you offer!,General Inquiry,M166
+T1105,Need help: I want to cancel my subscription and get my money back. Thanks.,Billing Issue,M085
+T1106,"hi support, my credit card was declined even though it has enough balance let me know what to do next",Billing Issue,M064
+T1107,"  to  whom it may concern, the mobile app is not compatible with my new operating system version please advise ",Technical Issue,M144
+T1108,"Hello team, I found a bug that deletes my draft when I switch tabs. Please help.",Technical Issue,M154
+T1109,"Dear support team, the notification feature stopped working. Thank you in advance.",Technical Issue,M120
+T1110,What is the process to become a verified seller? Please advise.,General Inquiry,M196
+T1111,my account access was revoked without any notice,Account Access,M044
+T1112,I HAVE A PROBLEM. THE SIGN IN BUTTON IS NOT RESPONDING ON MOBILE WAITING FOR YOUR REPLY,Technical Issue,M164
+T1113,"To whom it may concern, I am not able to log into my dashboard after changing my password. Please help.",Account Access,M045
+T1114,"Hello team, the otp code expires before I can type it. Can someone look into this?",account access,M022
+T1115,The price I was charged is higher than the price on your website. Can someone look into this?,Billing Issue,M083
+T1116,"Good morning, two factor authentication keeps rejecting my code. Please help.",Account Access,M008
+T1117,"Hi there, how long does shipping usually take? Please advise.",General Inquiry,M177
+T1118,"hey, the invoice page shows a different amount than my card statement",Billing Issue,M104
+T1119,"Hi, the notification feature stopped working.",Technical Issue,M120
+T1120,"Good morning, the verification code page keeps loading forever. Let me know what to do next.",Technical Issue,M160
+T1121,My refund has not arrived yet after two weeks. Can someone look into this?,Billing Issue,M068
+T1122,"good morning, the application closes by itself after a few seconds",Technical Issue,M139
+T1123,"to whom it may concern, i was billed for an upgrade i did not request i need an answer asap",Billing Issue,M094
+T1124,"Good morning, I want a refund for my last paymnt. Let me know what to do next.",Billing Issue,M058
+T1125,YOU CHARGED ME AFTER MY FREE TRIAL ENDED WITHOUT ANY WARNING LET ME KNOW WHAT TO DO NEXT,Billing Issue,M074
+T1126,I have a problem. I cannot log in to see my invoice. Thank you in advance.,Account Access,M046
+T1127,"Hi there, the verification code is not working. I have been waiting for a while.",Account Access,M003
+T1128,"hi, the proration on my plan change looks wrong on the bill let me know what to do next!",Billing Issue,M098
+T1129,Urgent: the password reset email never arrives in my inbox. I need an answer asap.,Account Access,M006
+T1130,Clicking the sumbit button does nothing. Can someone look into this?,Technical Issue,M129
+T1131,I have a problem. My files fail to sync between devices.,Technical Issue,M119
+T1132,"dear support team, can i schedule a demo of your product let me know what to do next",General Inquiry,M197
+T1133,my subscription renewal was charged incorrectly please advise!,Billing Issue,M059
+T1134,Need help: the software throws an exception after the latest update. Thanks.,Technical Issue,M132
+T1135,I would like to dispute a cahrge on my statement. Please advise.,Billing Issue,M077
+T1136,I was billed after I deleted my account. Please advise.,Billing Issue,M109
+T1137,the application shows a loading spinner forever,Technical Issue,M152
+T1138,Someone tried to log in to my account and now it is lcked. Thank you in advance.,Account Access,M036
+T1139,the web page crashes when i open my account settings,Technical Issue,M162
+T1140,urgent: i receive an error every time i submit a form!,Technical Issue,M113
+T1141,"Dear support team, I was overcharged on my last bill. I need an answer asap.",Billing Issue,M070
+T1142,urgent: i would like to regain access to my deactivated account please advise,Account Access,M023
+T1143,"Dear support team, there is a glitch where the buttons overlap on the screen.",Technical Issue,M138
+T1144,The video keeps buffering and stops playing. Thank you in advance.,Technical Issue,M122
+T1145,Please explain the extra fee on my latest invoice. Waiting for your reply.,Billing Issue,M090
+T1146,The proration on my plan change looks wrong on the bill. Please advise.,Billing Issue,M098
+T1147,"hi support, refnud request for a duplicate transaction",Billing Issue,M082
+T1148,how do i cancel my subscription i have been waiting for a while,General Inquiry,M213
+T1149,the verification code is not working,Account Access,M003
+T1150,"Hi there, my security question answer is not being accepted. Thanks.",Account Access,M019
+T1151,images are not lading on the website please help!,Technical Issue,M133
+T1152,the checkout page crashes before i can finish,Technical Issue,M141
+T1153,.,General Inquiry,JUNK5
+T1154,"Hello team, I need to update my recovery email because I lost accses to the old one. Let me know what to do next.",,M028
+T1155,"hi there, the application freezes on the billing screen let me know what to do next",Technical Issue,M163
+T1156,the api reurns an error when i send a request let me know what to do next!,Technical Issue,M142
+T1157,what should i do if i need to change my username please advise,General Inquiry,M220
+T1158,urgent: what features are included in the pro plan!,General Inquiry,M179
+T1159,urgent: my card has been charged but i did not receive a confirmation of payment!,Billing Issue,M087
+T1160,SIGN IN WITH FACEBOOK IS NOT LETTING ME INTO MY ACCUNT PLEASE ADVISE,Account Access,M026
+T1161,"Hi, I hope you are well. My account access was revoked without any notice. Let me know what to do next.",Account Access,M044
+T1162,"hi there, can you send me a receipt for my transaction i need an answer asap",Billing Issue,M071
+T1163,"Hey, how do I become a partner or reseller? Can someone look into this?",General Inquiry,M187
+T1164,Do you provde training for new users? Thank you in advance.,general inquiry,M180
+T1165,"hello team, can i schedule a demo of your product",General Inquiry,M197
+T1166,"hi, you charged me after my free trial ended without any waring please advise",Billing Issue,M074
+T1167,Need help: the dropdown menu does not open. Thank you in advance.,Technical Issue,M153
+T1168,"Hi, the discount code was not applied to my total. I have been waiting for a while.",Billing Issue,M069
+T1169,i need to reagin access to my deactivated account please advise!,Account Access,M023
+T1170,The verification code is not working. I have been waiting for a while.,Account Access,M003
+T1171,"Good morning, I found a bug that deletes my draft when I switch tabs. Thank you in advance.",Technical Issue,M154
+T1172,My bill shows a charge for a service I did not use. Thank you in advance.,Billing Issue,M079
+T1173,"hello, my payment receipt shows the wrong name please advise!",Billing Issue,M095
+T1174,"hi, do you have an offcie in my city",General Inquiry,M174
+T1175,I have a problem. The printing function is not working from the web portal. I need an answer asap.,Technical Issue,M146
+T1176,Do you provide training for new users?,General Inquiry,M180
+T1177,need help: there is a glitch where the buttons overlap on the screen please advise,Technical Issue,M138
+T1178,i have a problem. how does your referral program work,General Inquiry,M210
+T1179,how can i recover my account if i forgot my username let me know what to do next,Account Access,M041
+T1180,"hi, the app freezes when i open the settings page i need an answer asap",Technical Issue,M114
+T1181,Account verification failed and I can not continue to sign in. Thank you in advance.,Account Access,M033
+T1182,I never received the verification code on my phone. I need an answer asap.,Account Access,M004
+T1183,please refund the charge from yesterday thank you in advance,Billing Issue,M063
+T1184,"Hi, I hope you are well. Do you charge for extra storage? Waiting for your reply.",General Inquiry,M219
+T1185,"to whom it may concern, account verification failed and i can't continue to log in please help",Account Access,M033
+T1186,"Hey, the password reset email never arrives in my inbox. Please advise.",Account Access,M006
+T1187,the checkout billed me and then gave an error,Billing Issue,M108
+T1188,the report generation never finishes i need an answer asap,Technical Issue,M150
+T1189,Urgent: my refund has not arrived yet after two weeks. Let me know what to do next.,Billing Issue,M068
+T1190,"Dear support team, do you offer discounts for anunal plans? Thank you in advance.",General Inquiry,M189
+T1191,i have a problem. i need to reset my password but i no longer have the registered phone number i have been waiting for a while,Account Access,M038
+T1192,"DEAR SUPPORT TEAM, MY DEBIT CARD WAS CHARGED AFTER I REMOVED IT FROM MY ACCOUNT WAITING FOR YOUR REPLY",Billing Issue,M099
+T1193,i have a problem. can i integrate your product with other tools can someone look into this,General Inquiry,M204
+T1194,"Dear support team, the refund was only partial and I need the remaiing amount. Thanks.",Billing Issue,M092
+T1195,Do you offer customer support on weekends? I have been waiting for a while.,General Inquiry,M199
+T1196,"Good morning, what services do you offer? Thanks.",General Inquiry,M166
+T1197,"Hi, what features are included in the pro plan? Thank you in advance.",General Inquiry,M179
+T1198,what happens to my data if i cancel my plan!,General Inquiry,M201
+T1199,"Hi, I hope you are well. Pages are loading very slowly today. Waiting for your reply.",Technical Issue,M115
+T1200,"To whom it may concern, I want to regain access to my deactivated account.",Account Access,M023
+T1201,The sytsem is very slow when I apply filters. I have been waiting for a while.,Technical Issue,M137
+T1202,"Hi, I hope you are well. What is the difference between the basic and premium plans? Please help.",General Inquiry,M172
+T1203,"Hello team, the app crashes as soon as I open it.",Technical Issue,M118
+T1204,"Hi, what is your return policy? Thank you in advance.",General Inquiry,M183
+T1205,I have a problem. The dashboard charts are not displaying correctly. Thanks.,Technical Issue,M126
+T1206,The download gets stuck at 99 percent. Thanks.,Technical Issue,M131
+T1207,"Good morning, the otp code expires before I can type it. I need an answer asap.",Account Access,M022
+T1208,"To whom it may concern, does the premium plan include priority spuport? Can someone look into this?",General Inquiry,M203
+T1209,I need a tax invoice for my company. Please advise.,Billing Issue,M073
+T1210,"Hi, I hope you are well. The app frezees on the billing screen. Thanks.",Technical Issue,M163
+T1211,"hi there, do you provide training for new users i need an answer asap",General Inquiry,M180
+T1212,"Hello, I cannot verify my email address to finish signing in. Please advise.",Account Access,M015
+T1213,NEED HELP: MY SUBSCRIPTOIN FEE INCREASED AND I WAS NOT INFORMED,Billing Issue,M084
+T1214,"Good morning, how long does it take to process a refund? I need an answer asap.",General Inquiry,M217
+T1215,"hi, the sign in button is not responding on mobile please advise",Technical Issue,M164
+T1216,two factor authentication keeps rejecting my code thank you in advance!,Account Access,M008
+T1217,The otp code expires before I can type it. I need an answer asap.,Account Access,M022
+T1218,I need a refund for my last payment. Thanks.,Billing Issue,M058
+T1219,"Hello team, how often do you release updates? Please help.",general inquiry,M218
+T1220,need help: i cannot reset my pin to get into my accunt please advise,Account Access,M030
+T1221,"Hi, how do I reset my password? Please advise.",General Inquiry,M211
+T1222,"hi there, the subscription page is not loading let me know what to do next",Technical Issue,M161
+T1223,i can't access my account even after resetting my password i need an answer asap,Account Access,M002
+T1224,"Dear support team, the page keeps refreshing and I lose everything I typed. Thanks.",Technical Issue,M145
+T1225,"Hello team, can I scedule a demo of your product?",General Inquiry,M197
+T1226,"Hello team, the app shows a loading spinner forever. Please help.",Technical Issue,M152
+T1227,"hi, i hope you are well. i want to upadte my payment method on file please advise",Billing Issue,M065
+T1228,my username is not recognized by the system i need an answer asap,Account Access,M037
+T1229,"Hi, I hope you are well. Clicking the submit button does nothing. I need an answer asap.",Technical Issue,M129
+T1230,"dear support team, how do i change my profile picture let me know what to do next!",General Inquiry,M190
+T1231,"hi there, the dashboard charts are not displaying correctly thank you in advance",Technical,M126
+T1232,"hi, how do i reset my password",General Inquiry,M211
+T1233,please explain the extra fee on my latest invoice can someone look into this,Billing Issue,M090
+T1234,I cannot log in to download my receipt. I need an answer asap.,Account Access,M050
+T1235,"to whom it may concern, what languages does your plaform support",General Inquiry,M192
+T1236,I need to reset my password but I no longer have the registered phone number. Thank you in advance.,Account Access,M038
+T1237,"Hi support, the otp code expires before I can type it. Thanks.",Account Access,M022
+T1238,"Hey, my refund has not arrived yet after two weeks. Thanks.",Billing Issue,M068
+T1239,"Hi, I hope you are well. The refund was only partial and I need the remaining amount. Can someone look into this?",Billing Issue,M092
+T1240,"to whom it may concern, i need to recover my account to access my billing details",Account Access,M052
+T1241,"hi there, how does your referral program work thanks!",General Inquiry,M210
+T1242,"To whom it may concern, my bill shows a charge for a service I did not use. I need an answer asap.",Billing Issue,M079
+T1243,Images are not loading on the site. Let me know what to do next.,Technical Issue,M133
+T1244,i was overhcarged on my last bill thank you in advance,Billing Issue,M070
+T1245,DO YOU OFFER CUSTOMER SUPPORT ON WEEKENDS THANK YOU IN ADVANCE,General Inquiry,M199
+T1246,Do you offer a student discount? Thank you in advance.,General Inquiry,M169
+T1247,urgent: i cannot change my password because the old password is rejected waiting for your reply,Account Access,M021
+T1248,i would like a refund for my last payment can someone look into this,Billing Issue,M058
+T1249,the system is very slow when i apply filters can someone look into this,Technical Issue,M137
+T1250,i would like to know more about your pricing tiers waiting for your reply,General Inquiry,M209
+T1251,My payment receipt shows the wrong name. Can someone look into this?,Billing Issue,M095
+T1252,need help: there is an unknown charge on my bank statemnt from your company i need an answer asap,Billing Issue,M067
+T1253,"hi there, i keep getting an invalid credentials message thanks",Account Access,M027
+T1254,"dear support team, the sign in button is not responding on moblie i need an answer asap!",Technical Issue,M164
+T1255,What features are included in the pro plan? Can someone look into this?,General Inquiry,M179
+T1256,"Good morning, my card has been charged but I did not receive a confirmation of payment. Can someone look into this?",Billing Issue,M087
+T1257,I cannot change my password because the old password is rejected. I have been waiting for a while.,Account Access,M021
+T1258,"hi, the checkout charged me and then gave an error let me know what to do next",Billing Issue,M108
+T1259,"hi there, the checkout page crashes before i can finish i need an answer asap",Technical Issue,M141
+T1260,the sms code for logging in never comes i have been waiting for a while!,Account Access,M029
+T1261,the website layout is broken on my phone please advise,Technical Issue,M127
+T1262,"dear support team, my account got logged out and now it asks for a verification code that i do not have!",Account Access,M040
+T1263,"Good morning, the magic login link I received does not work.",Account Access,M042
+T1264,The page shows error 404 when I click on reports.,Technical Issue,M130
+T1265,Need help: I would like a refund for my last payment. Can someone look into this?,Billing Issue,M058
+T1266,"hi, i hope you are well. i lost my authenticator app and am unable to sign in let me know what to do next!",Account Access,M018
+T1267,"good morning, what payment methods do you accept please help",General Inquiry,M176
+T1268,"Hello, the sms code for logging in never comes. I have been waiting for a while.",Account Access,M029
+T1269,The notification feature stopped working. I need an answer asap.,Technical Issue,M120
+T1270,  Someone  tried to log in to my account and now it is locked. Please help. ,Account Access,M036
+T1271,How can I check my billing history? Let me know what to do next.,General Inquiry,M212
+T1272,need help: how does your referral program work!,General Inquiry,M210
+T1273,,Technical Issue,M165
+T1274,"Hi there, I am unable to log in on my new phone. I need an answer asap.",Account Access,M055
+T1275,,General Inquiry,M193
+T1276,"hi support, there is a bug in the eport to pdf feature thank you in advance",Technical Issue,M123
+T1277,I have a problem. My login credentials are rejected on the mobile app but work elsewhere. Thanks.,Account Access,M032
+T1278,the refund was only partial and i need the remaining amount i need an answer asap,billing issue,M092
+T1279,I forgot my password and cannot log in.,Account Access,M001
+T1280,how do i unlock my account,Account Access,M017
+T1281,Can I get a refund because I accidentally bought the premium plan. I have been waiting for a while.,Billing Issue,M100
+T1282,"Hello team, clicking the submit button does nothing. Let me know what to do next.",Technical Issue,M129
+T1283,"to whom it may concern, my data is not showing up after the update i have been waiting for a while",Technical Issue,M136
+T1284,"Hi there, what languages does your platform support? Please help.",General Inquiry,M192
+T1285,i have a problem. do you offer customer support on weekends please help,General Inquiry,M199
+T1286,"hi support, my credit card was declined even though it has enough balance",Billing Issue,M064
+T1287,"Hey, the mobile app frezes on the billing screen.",Technical Issue,M163
+T1288,are you open on public holdiays i need an answer asap!,General Inquiry,M186
+T1289,My payment receipt shows the wrong name.,Billing Issue,M095
+T1290,"Hi support, does the premium plan include priority support? Can someone look into this?",General Inquiry,M203
+T1291,,General Inquiry,M186
+T1292,is my data stored securely and where i need an answer asap,General Inquiry,M194
+T1293,"To whom it may concern, I can not log in to see my invoice.",Account Access,M046
+T1294,"Dear support team, I need a copy of my last three invoices. Let me know what to do next.",Billing Issue,M093
+T1295,urgent: i upgraded my account but the payment did not go through can someone look into this,Billing Issue,M102
+T1296,"Hello, can I transfer my subscription to someone else? Please advise.",General Inquiry,M191
+T1297,"Hello, the application closes by itself after a few seconds. I have been waiting for a while.",Technical Issue,M139
+T1298,"Hello, please explain the extra fee on my latest invocie. I need an answer asap.",Billing Issue,M090
+T1299,i have a problem. i was charged in the wrong currency i need an answer asap,Billing Issue,M091
+T1300,WHEN WILL THE NEW FEATRUE BE RELEASED I HAVE BEEN WAITING FOR A WHILE,General Inquiry,M184
+T1301,"hello, what should i do if i want to change my username thanks",General Inquiry,M220
+T1302,"hello team, do you have a user guide or documentation",General Inquiry,M185
+T1303,"Dear support team, what is the maximum file size I can uplaod?",General Inquiry,M205
+T1304,  urgent:  the app freezes when i open the settings page please advise ,Technical Issue,M114
+T1305,"hello team, i need a copy of my last three invoices thanks",Billing Issue,M093
+T1306,"good morning, the page keeps refreshing and i lose everything i typed",Technical Issue,M145
+T1307,"hello, i paid with paypal and the transaction is still pending",Billing Issue,M080
+T1308,The proration on my plan change looks wrong on the bill. I have been waiting for a while.,Billing,M098
+T1309,Need help: the price I was charged is hiher than the price on your website. Please help.,Billing Issue,M083
+T1310,"hello team, the password reset page shows a server error i need an answer asap",Technical Issue,M159
+T1311,"hello team, which browsers do you support i need an answer asap",General Inquiry,M188
+T1312,"hi, is there a mobile app available for your service let me know what to do next",General Inquiry,M171
+T1313,My annual subscription was renewed without my permission. Can someone look into this?,Billing,M075
+T1314,"to whom it may concern, the app shows a loading spinner forever can someone look into this",Technical Issue,M152
+T1315,"hi support, why was i charged a late fee i need an answer asap",billing,M078
+T1316,"hello team, how do i contact your sales team please advise",General Inquiry,M173
+T1317,i paid for the premium plan but my features are still locked thanks,Billing Issue,M107
+T1318,What is the maximum file size I can upload? I have been waiting for a while.,General Inquiry,M205
+T1319,"hello, i was overcharged on my last bill waiting for your reply!",Billing Issue,M070
+T1320,"Good morning, I think someone else hacked my account and changed my password. I have been waiting for a while.",Account Access,M014
+T1321,The printing function is not working from the web portal. Please advise.,Technical Issue,M146
+T1322,"Hi, I need to change the billing address on my invoice. I have been waiting for a while.",Billing Issue,M081
+T1323,HOW DO I BECOME A PARTNER OR RESELLER,General Inquiry,M187
+T1324,"Hey, I paid for the premium plan but my features are still locked. Waiting for your reply.",Billing Issue,M107
+T1325,"good morning, the mobile app shows a blank white screen can someone look into this",Technical Issue,M124
+T1326,"Hello, the application is draining my battery and running slowly. Thank you in advance.",Technical Issue,M128
+T1327,the integration with my calendar stopped working let me know what to do next,Technical Issue,M149
+T1328,"To whom it may concern, I cannot reset my pin to get into my account.",Account Access,M030
+T1329,"Hi support, my payment was deducted twice. Please help.",Billing Issue,M057
+T1330,  The  application freezes when I open the settings page. I have been waiting for a while. ,Technical Issue,M114
+T1331,i get a timeout error when i try to save my work can someone look into this,Technical Issue,M125
+T1332,"hello, my payment was deducted twice",Billing Issue,M057
+T1333,"HI, I HOPE YOU ARE WELL. I NEED MY MONEY BACK BECAUSE THE APP KEPT FAILING PLEASE HELP",Billing Issue,M110
+T1334,"Hi, I hope you are well. Does the premium plan include priority support? Waiting for your reply.",General Inquiry,M203
+T1335,"Dear support team, what is your return policy? Thanks.",general inquiry,M183
+T1336,The error message says something went wrong please try again. I have been waiting for a while.,Technical Issue,M147
+T1337,the refund was only partial and i need the remaining amount please advise!,Billing Issue,M092
+T1338,I see two identical tranasctions for the same order.,Billing Issue,M088
+T1339,urgent: there is a glitch where the buttons overlap on the screen thank you in advance,technical issue,M138
+T1340,the invoice page shows a different amount than my card statement waiting for your reply,BILLING ISSUE,M104
+T1341,The proration on my plan change looks wrong on the bill. Waiting for your reply.,Billing Issue,M098
+T1342,"Hi support, I cannot verify my email address to finish signing in. Please advise.",Account Access,M015
+T1343,"Hello, pages are loading very slowly today. Thank you in advance.",Technical Issue,M115
+T1344,MY SUBSCRIPTION RENEWAL WAS CHARGED INCORRECTLY LET ME KNOW WHAT TO DO NEXT,Billing Issue,M059
+T1345,Urgent: my payment went through but my order shows as unpaid. Thank you in advance.,Billing Issue,M072
+T1346,"Good morning, I found a bug that deletes my draft when I switch tabs. I have been waiting for a while.",Technical Issue,M154
+T1347,the website works on chrome but crashes on firefox can someone look into this,Technical Issue,M151
+T1348,Images are not loading on the website. Please help.,Technical Issue,M133
+T1349,the website is not loaing properly thanks,Technical Issue,M112
+T1350,THE SMS CODE FOR LOGGING IN NEVER COMES CAN SOMEONE LOOK INTO THIS,Account Access,M029
+T1351,"to whom it may concern, i am locked out of my profile!",Account Access,M020
+T1352,NEED HELP: THE WEBSITE WORKS ON CHROME BUT CRASHES ON FIREFOX,,M151
+T1353,The password reset email never arrives in my inbox. Please help.,Account Access,M006
+T1354,"Hi, the printing function is not working from the web portal. I need an answer asap.",Technical Issue,M146
+T1355,"DEAR SUPPORT TEAM, ACCOUNT VERIFICATION FAILED AND I CAN'T CONTINUE TO SIGN IN I HAVE BEEN WAITING FOR A WHILE",Account Access,M033
+T1356,"Hi, I hope you are well. I am unable to log in on my new phone. Thank you in advance.",Account Access,M055
+T1357,need help: the magic login link i received does not work,Account Access,M042
+T1358,I have not received my invoice for this month. Waiting for your reply.,Billing Issue,M060
+T1359,I was charged twice for my monthly subscription. Thanks.,Billing Issue,M056
+T1360,urgent: i need to cancel my subscription and get my money back,Billing Issue,M085
+T1361,how can i upgrade my plan i have been waiting for a while,General Inquiry,M167
+T1362,The login page crashes when I click sign in.,Technical,M156
+T1363,"Hi there, I need a copy of my last three invoices. Thank you in advance.",Billing Issue,M093
+T1364,i have a problem. an error appears every time i try to open my profile,Technical Issue,M165
+T1365,"Dear support team, my annual subscription was renewed without my permission. Let me know what to do next.",Billing Issue,M075
+T1366,"HI, I CHANGED MY PHONE NUMBER AND NOW I AM UNABLE TO GET THE LOGIN CODE",Account Access,M010
+T1367,need help: the verification code is not working thanks,Account Access,M003
+T1368,need help: is there a mobile app available for your service,General Inquiry,M171
+T1369,the dropdown menu does not open,Technical Issue,M153
+T1370,"Hey, can you send me a receipt for my transaction?",Billing Issue,M071
+T1371,need help: i am unable to log in on my new phone waiting for your reply,Account Access,M055
+T1372,"HI THERE, I KEEP GETTING AN INVALID CREDENTIALS MESSAGE THANK YOU IN ADVANCE",Account Access,M027
+T1373,i have a problem. i want my money back because the app kept failing,Billing Issue,M110
+T1374,"Hi, please help me recover my sign in details. I need an answer asap.",Account Access,M031
+T1375,"dear support team, the app freezes when i open the settings page thanks",Technical Issue,M114
+T1376,"To whom it may concern, I found a bug that deletes my draft when I switch tabs. Please help.",Technical Issue,M154
+T1377,The dashboard charts are not displaying correctly.,Technical Issue,M126
+T1378,Urgent: the app logs me out and says my password is wrong. I have been waiting for a while.,Account Acess,M049
+T1379,My card was billed and now my account shows the free plan. I have been waiting for a while.,Billing Issue,M103
+T1380,i can not authenticate with my fngerprint anymore and password sign in also fails thank you in advance!,Account Access,M043
+T1381,"Hi, I hope you are well. The printing fnction is not working from the web portal. I need an answer asap.",Technical Issue,M146
+T1382,"Hi there, how do I change my proifle picture? I have been waiting for a while.",General Inquiry,M190
+T1383,"Hello, I was billed for a plan I never subscribed to. Please advise.",Billing Issue,M066
+T1384,"hi there, what services do you offer thanks",General Inquiry,M166
+T1385,The upload button does not work.,Technical Issue,M117
+T1386,"Hi, I hope you are well. I enabled two step verification and now I cannot get in. Please advise.",Account Access,M039
+T1387,need help: my dark mode setting resets every time i restart the mobile app can someone look into this,Technical Issue,M143
+T1388,Need help: the sms code for loggng in never comes. Thank you in advance.,Account Access,M029
+T1389,"Hi, my account says it is disabled for security reasons. Let me know what to do next.",Account Access,M024
+T1390,"Hey, I was chaged for an extra user I never added. Let me know what to do next.",Billing Issue,M105
+T1391,"Dear support team, I need a refund for my last pyment. I have been waiting for a while.",Billing Issue,M058
+T1392,"Hi there, I was charged for an account I closed last month. Thanks.",Billing Issue,M101
+T1393,Need help: the web page crashes when I open my acount settings. I need an answer asap.,Technical Issue,M162
+T1394,"Hello team, I need to change the billing address on my invoice.",Billing Issue,M081
+T1395,THE PRINTING FUCNTION IS NOT WORKING FROM THE WEB PORTAL THANKS,Technical Issue,M146
+T1396,"hi, i hope you are well. the error message says something went wrong please try again let me know what to do next",Technical Issue,M147
+T1397,"hi support, the invoice pdf will not download",Technical Issue,M158
+T1398,"Hello team, I cannot reset my pin to get into my account. Waiting for your reply.",Account Access,M030
+T1399,My accunt has been locked after too many sign in attempts. I have been waiting for a while.,Account Access,M005
+T1400,The application keeps crashing. I have been waiting for a while.,Technical Issue,M111
+T1401,"Dear support team, I need a tax invoice for my company. Please advise.",Billing Issue,M073
+T1402,"Hi, I hope you are well. The page shows error 404 when I click on rpeorts.",Technical Issue,M130
+T1403,how do i cacel my subscription please advise!,General Inquiry,M213
+T1404,"Hello, I think someone else hacked my account and changed my password. I have been waiting for a while.",Account Access,M014
+T1405,Is there a limit on the number of projects I can create? Let me know what to do next.,General Inquiry,M207
+T1406,Clicking the submit button does nothing.,Technical Issue,M129
+T1407,I need to change the billing address on my invoice. Thank you in advance.,Billing Issue,M081
+T1408,"Hello team, do you plan to add a dark mode? I need an answer asap.",General Inquiry,M208
+T1409,the application keeps crashing let me know what to do next,Technical Issue,M111
+T1410,i cannot get past the captcha when trying to log in please advise!,Account Access,M035
+T1411,I cannot access my account even after resetting my password. Thanks.,Account Access,M002
+T1412,"  Good  morning, I cannot log in to see my invoice. Waiting for your reply. ",Account Access,M046
+T1413,the coupon i used did not reduce my bill,Billing Issue,M086
+T1414,I was charged twice for my monthly subscription. Can someone look into this?,Billing Issue,M056
+T1415,"Hello team, is my data stored securely and where? Thanks.",General Inquiry,M194
+T1416,"hi, i hope you are well. my account says it is disabled for security reasons i have been waiting for a while",Account Access,M024
+T1417,"Hi support, the search bar returns no results even though the data exists. Please help.",Technical Issue,M121
+T1418,the verification code is not working waiting for your reply,Account Access,M003
+T1419,I need a copy of my last three invoices. Please help.,BILLING ISSUE,M093
+T1420,an error apears every time i try to open my profile i need an answer asap,Technical Issue,M165
+T1421,"hi support, my files fail to sync between devices thank you in advance",Technical Issue,M119
+T1422,"hi there, which browsers do you support thank you in advance",General Inquiry,M188
+T1423,"Hi, I need to change the billing address on my invoice.",Billing Issue,M081
+T1424,"Hi there, what should I do if I need to change my usernmae? Waiting for your reply.",General Inquiry,M220
+T1425,"Hello team, my debit card was charged after I removed it from my account. Thanks.",Billing Issue,M099
+T1426,Need help: the system is very slow when I apply filters. Please advise.,Technical Issue,M137
+T1427,  i  need to update my recovery email because i lost access to the old one please advise! ,Account Access,M028
+T1428,  I  cannot attach files because the uploaer keeps failing. Let me know what to do next. ,Technical Issue,M140
+T1429,"To whom it may concern, can I get a refund because I accidentally bought the premium plan. Thank you in advance.",,M100
+T1430,"HEY, I NEED A TAX INVOICE FOR MY COMPANY CAN SOMEONE LOOK INTO THIS",Billing Issue,M073
+T1431,The system went down and I can't use any fetaures. Thanks.,Technical Issue,M155
+T1432,My refund has not arrvied yet after two weeks. Let me know what to do next.,Billing Issue,M068
+T1433,Urgent: there is a bug in the export to pdf feature. Thank you in advance.,Technical Issue,M123
+T1434,I paid for the premium plan but my features are still locked. Please advise.,Billing Issue,M107
+T1435,My username is not recognized by the system.,Account Access,M037
+T1436,need help: i never received the verification code on my phone thanks,ACCOUNT ACCESS,M004
+T1437,"hi, how do i get a certificate after completing a course please advise",General Inquiry,M202
+T1438,i was billed for a plan i never subscribed to please advise,,M066
+T1439,is there a mobile app available for your srvice can someone look into this,General Inquiry,M171
+T1440,My account got logged out and now it asks for a verification code that I do not have. I need an answer asap.,Account Access,M040
+T1441,The system is very slow when I apply filers. I need an answer asap.,Technical Issue,M137
+T1442,"Hello team, is there a free trial available? I need an answer asap.",General Inquiry,M178
+T1443,"hi support, i was billed twice for my monthly subscription thanks",Billing Issue,M056
+T1444,I have a problem. I see a 500 internal server error. Thank you in advance.,Technical Issue,M116
+T1445,,Billing Issue,M108
+T1446,I have a problem. I can't log in to download my receipt. I have been waiting for a while.,Account Access,M050
+T1447,Need help: I need my money back beause the mobile app kept failing. I have been waiting for a while.,Billing Issue,M110
+T1448,"Hey, what happens to my data if I cancel my plan?",General Inquiry,M201
+T1449,urgent: my security question answer is not being accepted i have been waiting for a while,Account Access,M019
+T1450,"Hi, I get a timeout error when I try to save my work. Thanks.",Technical Issue,M125
+T1451,The subscription page is not loading. Can someone look into this?,Technical Issue,M161
+T1452,"Hi, can you explain how your pricing works? Please advise.",General Inquiry,M214
+T1453,i have a problem. the reset password link has expired i have been waiting for a while,Account Access,M013
+T1454,"Good morning, I am unable to sign in to canel my subscription. Please help.",Account Access,M048
+T1455,"Good morning, can you tell me more about your enterprise options? Please help.",General Inquiry,M182
+T1456,There is an unknown charge on my bank statement from your company.,Billing Issue,M067
+T1457,"Good morning, I lost my authenticator app and am unable to log in.",Account Access,M018
+T1458,need help: the report generation never finishes,Technical Issue,M150
+T1459,Urgent: the payment page shows an error when I enter my card details.,Technical Issue,M157
+T1460,The site crashes when I open my account settings. Can someone look into this?,Technical Issue,M162
+T1461,How many users can I add to the standard plan?,General Inquiry,M193
+T1462,"good morning, there is a bug in the export to pdf feature",Technical Issue,M123
+T1463,"to whom it may concern, i need to change the billing address on my invoice please help",Billing Issue,M081
+T1464,"Hi, the subscription page is not loading. Let me know what to do next.",Technical Issue,M161

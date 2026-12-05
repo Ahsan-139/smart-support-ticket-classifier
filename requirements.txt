@@ -1,0 +1,7 @@
+# Google Colab already has all of these installed.
+pandas
+numpy
+matplotlib
+scikit-learn
+# only needed to run the notebook locally:
+notebook
